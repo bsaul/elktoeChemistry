@@ -58,6 +58,134 @@ The `elktoeChemistry` R package contains the source data and functions needed fo
 ```{r message=FALSE}
 library(elktoeChemistry)
 library(stringr)
+
+write_csvs <- function(data, file_path) {
+  base <- tools::file_path_sans_ext(file_path)
+  
+  list_cols <- names(data)[purrr::map_lgl(data, is.list)]
+  
+  # Write the main file
+  readr::write_csv(
+    data %>% dplyr::select(-dplyr::one_of(list_cols)), 
+    glue::glue("{base}.csv")
+  )
+  
+  # Write list columns
+  for(lc in list_cols) {
+    nested <- data %>% 
+      dplyr::select(-dplyr::one_of(setdiff(list_cols, lc))) %>%
+      tidyr::unnest(cols = dplyr::all_of(lc), names_sep = "_")
+      
+    readr::write_csv(nested, glue::glue("{base}_{lc}.csv"))
+  }
+}
+
+write_data_dictionary <- function(data_list, output_dir) {
+  
+  infer_column_description <- function(col) {
+    
+    # Try to extract element symbol from pattern like Pb208_CPS or Mg_ppm_m24
+    # Pattern 1: Starts with Capital, optional lowercase, then number or underscore
+    # e.g. Pb208 -> Pb, Mg_ppm -> Mg
+    
+    element_match <- stringr::str_match(col, "^([A-Z][a-z]?)\\d*(_ppm|_CPS)")
+    element_name  <- ""
+    if (!is.na(element_match[1, 2])) {
+      sym <- element_match[1, 2]
+      # Lookup name if possible
+      try({
+        name <- PeriodicTable::name(sym)
+        if(!is.na(name) && name != "structure(list()") { # PeriodicTable sometimes returns weird stuff on failure?
+           element_name <- paste0(": ", name)
+        }
+      }, silent = TRUE)
+    }
+
+    case_when(
+      col == "id" ~ "Unique specimen identifier",
+      col == "transect" ~ "Laser ablation transect identifier (L/R/C)",
+      col == "distance" ~ "Distance along the transect (microns)",
+      col == "layer" ~ "Shell layer (ncr = nacre, psm = prismatic, ipx/opx = epoxy)",
+      col == "annuli" ~ "Annual growth ring identifier",
+      col == "species" ~ "Mussel species",
+      col == "river" ~ "River name",
+      col == "site" ~ "Site name",
+      col == "site_num" ~ "Numeric site identifier",
+      col == "Z" ~ "Treatment group assignment for randomization inference",
+      col == "obs" ~ "Observation index",
+      grepl("weight", col) ~ "Weight measurement (g)",
+      grepl("length", col) ~ "Shell length (mm)",
+      grepl("width", col) ~ "Shell width (mm)",
+      grepl("height", col) ~ "Shell height (mm)",
+      grepl("_CPS$", col) ~ paste0("Counts Per Second (raw ICP-MS signal)", element_name),
+      grepl("_ppm$", col) ~ paste0("Concentration in Parts Per Million", element_name),
+      col == "lod" ~ "Lower Limit of Detection",
+      col == "element" ~ "Chemical element symbol",
+      col == "mass" ~ "Atomic mass",
+      col == "symb" ~ "Element symbol",
+      col == "name" ~ "Element name", 
+      TRUE ~ ""
+    )
+  }
+
+  readme_path <- file.path(output_dir, "README.md")
+  
+  sink(readme_path)
+  cat("# ELKTOE CHEMISTRY DATA MANIFEST\n\n")
+  cat(sprintf("Generated on: %s\n\n", Sys.Date()))
+  
+  cat("## Files\n\n")
+  files <- list.files(output_dir, pattern = "\\.(rds|csv)$")
+  for(f in files) {
+    cat(sprintf("- `%s`\n", f))
+  }
+  cat("\n")
+  
+  cat("## Data Dictionary\n\n")
+  
+  # Recursive function to document a dataframe
+  document_df <- function(df, title) {
+    cat(sprintf("### %s\n\n", title))
+    
+    # Identify list columns
+    list_cols <- names(df)[purrr::map_lgl(df, is.list)]
+    if(length(list_cols) > 0) {
+      cat(sprintf("**Note**: Contains nested list columns: `%s`. These are exported as separate CSVs (e.g., `%s_COLUMNNAME.csv`).\n\n", 
+                  paste(list_cols, collapse = ", "), title))
+    }
+
+    # Document current columns
+    cat("| Column | Type | Description |\n")
+    cat("|---|---|---|\n")
+    
+    types <- purrr::map_chr(df, ~ paste(class(.x), collapse = "/"))
+    for(col in names(df)) {
+        desc <- infer_column_description(col)
+        cat(sprintf("| %s | %s | %s |\n", col, types[[col]], desc))
+    }
+    cat("\n")
+    
+    # Recursively document list columns
+    for(lc in list_cols) {
+       # Safely unnest to find structure
+       # We follow the same logic as write_csvs: tidyr::unnest(cols = dplyr::all_of(lc), names_sep = "_")
+       try({
+         # We only need enough info to determine structure, so head(10) is safer/faster
+         sub_df <- df %>% 
+           dplyr::select(-dplyr::one_of(setdiff(list_cols, lc))) %>%
+           head(100) %>%
+           tidyr::unnest(cols = dplyr::all_of(lc), names_sep = "_")
+         
+         document_df(sub_df,  glue::glue("{title}_{lc}"))
+       }, silent = TRUE)
+    }
+  }
+  
+  for(name in names(data_list)) {
+    document_df(data_list[[name]], name)
+  }
+  sink()
+}
 ```
 
 
@@ -267,6 +395,7 @@ valve_chemistry <-
   dplyr::select(id, transect, distance = scan_distance, everything(), -time, -note)
 
 saveRDS(valve_chemistry, file = params$outputs$chemistry)
+write_csvs(valve_chemistry, file = params$outputs$chemistry)
 ```
 
 ## Lower limit of detection data
@@ -318,6 +447,7 @@ lod <-
   ) 
 
 saveRDS(lod, file = params$outputs$lod)
+write_csvs(lod, file = params$outputs$lod)
 ```
 
 
@@ -490,6 +620,7 @@ str(valve_measurements)
 
 ## Save measurements ####
 saveRDS(valve_measurements, file = params$outputs$measurements)
+write_csvs(valve_measurements, file = params$outputs$measurements)
 ```
 
 # Linking Anatomical Location to Chemistry
@@ -1032,6 +1163,7 @@ valve_data <-
 
 ```{r}
 saveRDS(valve_data, file = params$outputs$valve_data)
+write_csvs(valve_data, file = params$outputs$valve_data)
 ```
 
 ## Create a dataset of data on elements measured by LA-ICP-MS
@@ -1059,6 +1191,21 @@ element_info <-
       by = 'symb')
 
 saveRDS(element_info, file = params$outputs$element_info)
+saveRDS(element_info, file = params$outputs$element_info)
+write_csvs(element_info, file = params$outputs$element_info)
+
+# Generate Data Dictionary
+out_dir <- dirname(params$outputs$chemistry)
+write_data_dictionary(
+  list(
+    valve_chemistry = valve_chemistry,
+    lod = lod,
+    valve_measurements = valve_measurements,
+    valve_data = valve_data,
+    element_info = element_info
+  ), 
+  output_dir = out_dir
+)
 ```
 
 # Et cetera
