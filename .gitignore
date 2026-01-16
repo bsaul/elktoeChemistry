@@ -27,5 +27,7 @@ extdata/MajorHydro*
 extdata/Municipal*
 *Rproj
 *_cache*
+vignettes/*.html
+vignettes/**/*.png
 
 .envrc
