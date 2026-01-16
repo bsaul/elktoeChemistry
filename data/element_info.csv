@@ -1,0 +1,27 @@
+element,symb,element_label,name,group,period,type,mass,color
+Mg_ppm_m24,Mg,Mg_m24,Magnesium,2,3,Alkaline Earth Metal,24.305,#8AFF00
+Mg_ppm_m25,Mg,Mg_m25,Magnesium,2,3,Alkaline Earth Metal,24.305,#8AFF00
+Cr_ppm_m53,Cr,Cr_m53,Chromium,6,4,Transition Metal,51.9961,#8A99C7
+Mn_ppm_m55,Mn,Mn_m55,Manganese,7,4,Transition Metal,54.938049,#9C7AC7
+Fe_ppm_m57,Fe,Fe_m57,Iron,8,4,Transition Metal,55.845,#E06633
+Co_ppm_m59,Co,Co_m59,Cobalt,9,4,Transition Metal,58.9332,#F08FA1
+Ni_ppm_m60,Ni,Ni_m60,Nickel,10,4,Transition Metal,58.6934,#4FD14F
+Cu_ppm_m63,Cu,Cu_m63,Copper,11,4,Transition Metal,63.546,#C78033
+Cu_ppm_m65,Cu,Cu_m65,Copper,11,4,Transition Metal,63.546,#C78033
+Zn_ppm_m66,Zn,Zn_m66,Zinc,12,4,Transition Metal,65.38,#7D80B0
+Zn_ppm_m68,Zn,Zn_m68,Zinc,12,4,Transition Metal,65.38,#7D80B0
+As_ppm_m75,As,As_m75,Arsenic,15,4,Metalloid,74.9216,#BD80E3
+Sr_ppm_m88,Sr,Sr_m88,Strontium,2,5,Alkaline Earth Metal,87.62,#00FF00
+Mo_ppm_m95,Mo,Mo_m95,Molybdenum,6,5,Transition Metal,95.96,#54B5B5
+Cd_ppm_m111,Cd,Cd_m111,Cadmium,12,5,Transition Metal,112.411,#FFD98F
+Sn_ppm_m118,Sn,Sn_m118,Tin,14,5,Metal,118.701,#668080
+Ba_ppm_m138,Ba,Ba_m138,Barium,2,6,Alkaline Earth Metal,137.327,#00C900
+Hg_ppm_m202,Hg,Hg_m202,Mercury,12,6,Transition Metal,200.59,#B5B5C2
+Pb_ppm_m208,Pb,Pb_m208,Lead,14,6,Metal,207.2,#575961
+U_ppm_m238,U,U_m238,Uranium,21,7,Actinide,238.02891,#008FFF
+obs,ob,obs,NA,NA,NA,NA,NA,NA
+Pb208_CPS,Pb,Pb208_CPS,Lead,14,6,Metal,207.2,#575961
+Ca43_CPS,Ca,Ca43_CPS,Calcium,2,4,Alkaline Earth Metal,40.078,#3DFF00
+Se82_CPS,Se,Se82_CPS,Selenium,16,4,Nonmetal,78.96,#FFA100
+Kr83_CPS,Kr,Kr83_CPS,Krypton,18,4,Noble Gas,83.798,#5CB8D1
+drawer,dr,drawer,NA,NA,NA,NA,NA,NA
