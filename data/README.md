@@ -354,3 +354,2464 @@ Generated on: 2026-01-16
 | mass | numeric | Atomic mass |
 | color | character |  |
 
+
+
+### Added from Prepare Analysis Data
+
+## Data Dictionary (Analysis Data)
+
+### prepared_analysis_data
+
+**Note**: Contains nested list columns: `chemistry, distance, lod`. These are exported as separate CSVs (e.g., `prepared_analysis_data_COLUMNNAME.csv`).
+
+| Column | Type | Description |
+|---|---|---|
+| id | character | Unique specimen identifier |
+| transect | character | Laser ablation transect identifier (L/R/C) |
+| river | character | River name |
+| site | character | Site name |
+| site_num | integer | Numeric site identifier |
+| species | character | Mussel species |
+| baseline_volume | numeric |  |
+| baseline_width | numeric | Shell width (mm) |
+| baseline_length | numeric | Shell length (mm) |
+| baseline_height | numeric | Shell height (mm) |
+| baseline_weight | numeric | Weight measurement (g) |
+| n_annuli | numeric |  |
+| drawer | numeric |  |
+| dead | numeric |  |
+| prop_weight_lost | numeric | Weight measurement (g) |
+| moribund | numeric |  |
+| final_status | ordered/factor |  |
+| agrp_any_A | logical |  |
+| agrp_any_B | logical |  |
+| agrp_first_transect | logical |  |
+| agrp_first_transect_with_A | logical |  |
+| agrp_first_transect_with_B | logical |  |
+| agrp_first_transect_with_AB | logical |  |
+| agrp_transect_most_A | logical |  |
+| chemistry | list |  |
+| distance | list | Distance along the transect (microns) |
+| lod | list | Lower Limit of Detection |
+| transect_filter | list |  |
+
+### prepared_analysis_data_distance
+
+| Column | Type | Description |
+|---|---|---|
+| id | character | Unique specimen identifier |
+| transect | character | Laser ablation transect identifier (L/R/C) |
+| river | character | River name |
+| site | character | Site name |
+| site_num | integer | Numeric site identifier |
+| species | character | Mussel species |
+| baseline_volume | numeric |  |
+| baseline_width | numeric | Shell width (mm) |
+| baseline_length | numeric | Shell length (mm) |
+| baseline_height | numeric | Shell height (mm) |
+| baseline_weight | numeric | Weight measurement (g) |
+| n_annuli | numeric |  |
+| drawer | numeric |  |
+| dead | numeric |  |
+| prop_weight_lost | numeric | Weight measurement (g) |
+| moribund | numeric |  |
+| final_status | ordered/factor |  |
+| agrp_any_A | logical |  |
+| agrp_any_B | logical |  |
+| agrp_first_transect | logical |  |
+| agrp_first_transect_with_A | logical |  |
+| agrp_first_transect_with_B | logical |  |
+| agrp_first_transect_with_AB | logical |  |
+| agrp_transect_most_A | logical |  |
+| distance_distance | numeric |  |
+| distance_layer | character |  |
+| distance_annuli | character |  |
+| distance_obs | integer |  |
+| transect_filter | list |  |
+
+### prepared_analysis_data_lod
+
+| Column | Type | Description |
+|---|---|---|
+| id | character | Unique specimen identifier |
+| transect | character | Laser ablation transect identifier (L/R/C) |
+| river | character | River name |
+| site | character | Site name |
+| site_num | integer | Numeric site identifier |
+| species | character | Mussel species |
+| baseline_volume | numeric |  |
+| baseline_width | numeric | Shell width (mm) |
+| baseline_length | numeric | Shell length (mm) |
+| baseline_height | numeric | Shell height (mm) |
+| baseline_weight | numeric | Weight measurement (g) |
+| n_annuli | numeric |  |
+| drawer | numeric |  |
+| dead | numeric |  |
+| prop_weight_lost | numeric | Weight measurement (g) |
+| moribund | numeric |  |
+| final_status | ordered/factor |  |
+| agrp_any_A | logical |  |
+| agrp_any_B | logical |  |
+| agrp_first_transect | logical |  |
+| agrp_first_transect_with_A | logical |  |
+| agrp_first_transect_with_B | logical |  |
+| agrp_first_transect_with_AB | logical |  |
+| agrp_transect_most_A | logical |  |
+| lod_element | character |  |
+| lod_lod | numeric |  |
+| transect_filter | list |  |
+
+
+
+### Added from Prepare Analysis Data
+
+## Data Dictionary (Analysis Data)
+
+### prepared_analysis_data
+
+**Note**: Contains nested list columns: `chemistry, distance, lod`. These are exported as separate CSVs (e.g., `prepared_analysis_data_COLUMNNAME.csv`).
+
+| Column | Type | Description |
+|---|---|---|
+| id | character | Unique specimen identifier |
+| transect | character | Laser ablation transect identifier (L/R/C) |
+| river | character | River name |
+| site | character | Site name |
+| site_num | integer | Numeric site identifier |
+| species | character | Mussel species |
+| baseline_volume | numeric |  |
+| baseline_width | numeric | Shell width (mm) |
+| baseline_length | numeric | Shell length (mm) |
+| baseline_height | numeric | Shell height (mm) |
+| baseline_weight | numeric | Weight measurement (g) |
+| n_annuli | numeric |  |
+| drawer | numeric |  |
+| dead | numeric |  |
+| prop_weight_lost | numeric | Weight measurement (g) |
+| moribund | numeric |  |
+| final_status | ordered/factor |  |
+| agrp_any_A | logical |  |
+| agrp_any_B | logical |  |
+| agrp_first_transect | logical |  |
+| agrp_first_transect_with_A | logical |  |
+| agrp_first_transect_with_B | logical |  |
+| agrp_first_transect_with_AB | logical |  |
+| agrp_transect_most_A | logical |  |
+| chemistry | list |  |
+| distance | list | Distance along the transect (microns) |
+| lod | list | Lower Limit of Detection |
+| transect_filter | list |  |
+
+### prepared_analysis_data_distance
+
+| Column | Type | Description |
+|---|---|---|
+| id | character | Unique specimen identifier |
+| transect | character | Laser ablation transect identifier (L/R/C) |
+| river | character | River name |
+| site | character | Site name |
+| site_num | integer | Numeric site identifier |
+| species | character | Mussel species |
+| baseline_volume | numeric |  |
+| baseline_width | numeric | Shell width (mm) |
+| baseline_length | numeric | Shell length (mm) |
+| baseline_height | numeric | Shell height (mm) |
+| baseline_weight | numeric | Weight measurement (g) |
+| n_annuli | numeric |  |
+| drawer | numeric |  |
+| dead | numeric |  |
+| prop_weight_lost | numeric | Weight measurement (g) |
+| moribund | numeric |  |
+| final_status | ordered/factor |  |
+| agrp_any_A | logical |  |
+| agrp_any_B | logical |  |
+| agrp_first_transect | logical |  |
+| agrp_first_transect_with_A | logical |  |
+| agrp_first_transect_with_B | logical |  |
+| agrp_first_transect_with_AB | logical |  |
+| agrp_transect_most_A | logical |  |
+| distance_distance | numeric |  |
+| distance_layer | character |  |
+| distance_annuli | character |  |
+| distance_obs | integer |  |
+| transect_filter | list |  |
+
+### prepared_analysis_data_lod
+
+| Column | Type | Description |
+|---|---|---|
+| id | character | Unique specimen identifier |
+| transect | character | Laser ablation transect identifier (L/R/C) |
+| river | character | River name |
+| site | character | Site name |
+| site_num | integer | Numeric site identifier |
+| species | character | Mussel species |
+| baseline_volume | numeric |  |
+| baseline_width | numeric | Shell width (mm) |
+| baseline_length | numeric | Shell length (mm) |
+| baseline_height | numeric | Shell height (mm) |
+| baseline_weight | numeric | Weight measurement (g) |
+| n_annuli | numeric |  |
+| drawer | numeric |  |
+| dead | numeric |  |
+| prop_weight_lost | numeric | Weight measurement (g) |
+| moribund | numeric |  |
+| final_status | ordered/factor |  |
+| agrp_any_A | logical |  |
+| agrp_any_B | logical |  |
+| agrp_first_transect | logical |  |
+| agrp_first_transect_with_A | logical |  |
+| agrp_first_transect_with_B | logical |  |
+| agrp_first_transect_with_AB | logical |  |
+| agrp_transect_most_A | logical |  |
+| lod_element | character |  |
+| lod_lod | numeric |  |
+| transect_filter | list |  |
+
+
+
+### Added from Prepare Analysis Data
+
+## Data Dictionary (Analysis Data)
+
+### prepared_analysis_data
+
+**Note**: Contains nested list columns: `chemistry, distance, lod`. These are exported as separate CSVs (e.g., `prepared_analysis_data_COLUMNNAME.csv`).
+
+| Column | Type | Description |
+|---|---|---|
+| id | character | Unique specimen identifier |
+| transect | character | Laser ablation transect identifier (L/R/C) |
+| river | character | River name |
+| site | character | Site name |
+| site_num | integer | Numeric site identifier |
+| species | character | Mussel species |
+| baseline_volume | numeric |  |
+| baseline_width | numeric | Shell width (mm) |
+| baseline_length | numeric | Shell length (mm) |
+| baseline_height | numeric | Shell height (mm) |
+| baseline_weight | numeric | Weight measurement (g) |
+| n_annuli | numeric |  |
+| drawer | numeric |  |
+| dead | numeric |  |
+| prop_weight_lost | numeric | Weight measurement (g) |
+| moribund | numeric |  |
+| final_status | ordered/factor |  |
+| agrp_any_A | logical |  |
+| agrp_any_B | logical |  |
+| agrp_first_transect | logical |  |
+| agrp_first_transect_with_A | logical |  |
+| agrp_first_transect_with_B | logical |  |
+| agrp_first_transect_with_AB | logical |  |
+| agrp_transect_most_A | logical |  |
+| chemistry | list |  |
+| distance | list | Distance along the transect (microns) |
+| lod | list | Lower Limit of Detection |
+| transect_filter | list |  |
+
+### prepared_analysis_data_distance
+
+| Column | Type | Description |
+|---|---|---|
+| id | character | Unique specimen identifier |
+| transect | character | Laser ablation transect identifier (L/R/C) |
+| river | character | River name |
+| site | character | Site name |
+| site_num | integer | Numeric site identifier |
+| species | character | Mussel species |
+| baseline_volume | numeric |  |
+| baseline_width | numeric | Shell width (mm) |
+| baseline_length | numeric | Shell length (mm) |
+| baseline_height | numeric | Shell height (mm) |
+| baseline_weight | numeric | Weight measurement (g) |
+| n_annuli | numeric |  |
+| drawer | numeric |  |
+| dead | numeric |  |
+| prop_weight_lost | numeric | Weight measurement (g) |
+| moribund | numeric |  |
+| final_status | ordered/factor |  |
+| agrp_any_A | logical |  |
+| agrp_any_B | logical |  |
+| agrp_first_transect | logical |  |
+| agrp_first_transect_with_A | logical |  |
+| agrp_first_transect_with_B | logical |  |
+| agrp_first_transect_with_AB | logical |  |
+| agrp_transect_most_A | logical |  |
+| distance_distance | numeric |  |
+| distance_layer | character |  |
+| distance_annuli | character |  |
+| distance_obs | integer |  |
+| transect_filter | list |  |
+
+### prepared_analysis_data_lod
+
+| Column | Type | Description |
+|---|---|---|
+| id | character | Unique specimen identifier |
+| transect | character | Laser ablation transect identifier (L/R/C) |
+| river | character | River name |
+| site | character | Site name |
+| site_num | integer | Numeric site identifier |
+| species | character | Mussel species |
+| baseline_volume | numeric |  |
+| baseline_width | numeric | Shell width (mm) |
+| baseline_length | numeric | Shell length (mm) |
+| baseline_height | numeric | Shell height (mm) |
+| baseline_weight | numeric | Weight measurement (g) |
+| n_annuli | numeric |  |
+| drawer | numeric |  |
+| dead | numeric |  |
+| prop_weight_lost | numeric | Weight measurement (g) |
+| moribund | numeric |  |
+| final_status | ordered/factor |  |
+| agrp_any_A | logical |  |
+| agrp_any_B | logical |  |
+| agrp_first_transect | logical |  |
+| agrp_first_transect_with_A | logical |  |
+| agrp_first_transect_with_B | logical |  |
+| agrp_first_transect_with_AB | logical |  |
+| agrp_transect_most_A | logical |  |
+| lod_element | character |  |
+| lod_lod | numeric |  |
+| transect_filter | list |  |
+
+
+
+### Added from Prepare Analysis Data
+
+## Data Dictionary (Analysis Data)
+
+### prepared_analysis_data
+
+**Note**: Contains nested list columns: `chemistry, distance, lod`. These are exported as separate CSVs (e.g., `prepared_analysis_data_COLUMNNAME.csv`).
+
+| Column | Type | Description |
+|---|---|---|
+| id | character | Unique specimen identifier |
+| transect | character | Laser ablation transect identifier (L/R/C) |
+| river | character | River name |
+| site | character | Site name |
+| site_num | integer | Numeric site identifier |
+| species | character | Mussel species |
+| baseline_volume | numeric |  |
+| baseline_width | numeric | Shell width (mm) |
+| baseline_length | numeric | Shell length (mm) |
+| baseline_height | numeric | Shell height (mm) |
+| baseline_weight | numeric | Weight measurement (g) |
+| n_annuli | numeric |  |
+| drawer | numeric |  |
+| dead | numeric |  |
+| prop_weight_lost | numeric | Weight measurement (g) |
+| moribund | numeric |  |
+| final_status | ordered/factor |  |
+| agrp_any_A | logical |  |
+| agrp_any_B | logical |  |
+| agrp_first_transect | logical |  |
+| agrp_first_transect_with_A | logical |  |
+| agrp_first_transect_with_B | logical |  |
+| agrp_first_transect_with_AB | logical |  |
+| agrp_transect_most_A | logical |  |
+| chemistry | list |  |
+| distance | list | Distance along the transect (microns) |
+| lod | list | Lower Limit of Detection |
+| transect_filter | list |  |
+
+### prepared_analysis_data_distance
+
+| Column | Type | Description |
+|---|---|---|
+| id | character | Unique specimen identifier |
+| transect | character | Laser ablation transect identifier (L/R/C) |
+| river | character | River name |
+| site | character | Site name |
+| site_num | integer | Numeric site identifier |
+| species | character | Mussel species |
+| baseline_volume | numeric |  |
+| baseline_width | numeric | Shell width (mm) |
+| baseline_length | numeric | Shell length (mm) |
+| baseline_height | numeric | Shell height (mm) |
+| baseline_weight | numeric | Weight measurement (g) |
+| n_annuli | numeric |  |
+| drawer | numeric |  |
+| dead | numeric |  |
+| prop_weight_lost | numeric | Weight measurement (g) |
+| moribund | numeric |  |
+| final_status | ordered/factor |  |
+| agrp_any_A | logical |  |
+| agrp_any_B | logical |  |
+| agrp_first_transect | logical |  |
+| agrp_first_transect_with_A | logical |  |
+| agrp_first_transect_with_B | logical |  |
+| agrp_first_transect_with_AB | logical |  |
+| agrp_transect_most_A | logical |  |
+| distance_distance | numeric |  |
+| distance_layer | character |  |
+| distance_annuli | character |  |
+| distance_obs | integer |  |
+| transect_filter | list |  |
+
+### prepared_analysis_data_lod
+
+| Column | Type | Description |
+|---|---|---|
+| id | character | Unique specimen identifier |
+| transect | character | Laser ablation transect identifier (L/R/C) |
+| river | character | River name |
+| site | character | Site name |
+| site_num | integer | Numeric site identifier |
+| species | character | Mussel species |
+| baseline_volume | numeric |  |
+| baseline_width | numeric | Shell width (mm) |
+| baseline_length | numeric | Shell length (mm) |
+| baseline_height | numeric | Shell height (mm) |
+| baseline_weight | numeric | Weight measurement (g) |
+| n_annuli | numeric |  |
+| drawer | numeric |  |
+| dead | numeric |  |
+| prop_weight_lost | numeric | Weight measurement (g) |
+| moribund | numeric |  |
+| final_status | ordered/factor |  |
+| agrp_any_A | logical |  |
+| agrp_any_B | logical |  |
+| agrp_first_transect | logical |  |
+| agrp_first_transect_with_A | logical |  |
+| agrp_first_transect_with_B | logical |  |
+| agrp_first_transect_with_AB | logical |  |
+| agrp_transect_most_A | logical |  |
+| lod_element | character |  |
+| lod_lod | numeric |  |
+| transect_filter | list |  |
+
+
+
+### Added from Prepare Analysis Data
+
+## Data Dictionary (Analysis Data)
+
+### prepared_analysis_data
+
+**Note**: Contains nested list columns: `chemistry, distance, lod`. These are exported as separate CSVs (e.g., `prepared_analysis_data_COLUMNNAME.csv`).
+
+| Column | Type | Description |
+|---|---|---|
+| id | character | Unique specimen identifier |
+| transect | character | Laser ablation transect identifier (L/R/C) |
+| river | character | River name |
+| site | character | Site name |
+| site_num | integer | Numeric site identifier |
+| species | character | Mussel species |
+| baseline_volume | numeric |  |
+| baseline_width | numeric | Shell width (mm) |
+| baseline_length | numeric | Shell length (mm) |
+| baseline_height | numeric | Shell height (mm) |
+| baseline_weight | numeric | Weight measurement (g) |
+| n_annuli | numeric |  |
+| drawer | numeric |  |
+| dead | numeric |  |
+| prop_weight_lost | numeric | Weight measurement (g) |
+| moribund | numeric |  |
+| final_status | ordered/factor |  |
+| agrp_any_A | logical |  |
+| agrp_any_B | logical |  |
+| agrp_first_transect | logical |  |
+| agrp_first_transect_with_A | logical |  |
+| agrp_first_transect_with_B | logical |  |
+| agrp_first_transect_with_AB | logical |  |
+| agrp_transect_most_A | logical |  |
+| chemistry | list |  |
+| distance | list | Distance along the transect (microns) |
+| lod | list | Lower Limit of Detection |
+| transect_filter | list |  |
+
+### prepared_analysis_data_distance
+
+| Column | Type | Description |
+|---|---|---|
+| id | character | Unique specimen identifier |
+| transect | character | Laser ablation transect identifier (L/R/C) |
+| river | character | River name |
+| site | character | Site name |
+| site_num | integer | Numeric site identifier |
+| species | character | Mussel species |
+| baseline_volume | numeric |  |
+| baseline_width | numeric | Shell width (mm) |
+| baseline_length | numeric | Shell length (mm) |
+| baseline_height | numeric | Shell height (mm) |
+| baseline_weight | numeric | Weight measurement (g) |
+| n_annuli | numeric |  |
+| drawer | numeric |  |
+| dead | numeric |  |
+| prop_weight_lost | numeric | Weight measurement (g) |
+| moribund | numeric |  |
+| final_status | ordered/factor |  |
+| agrp_any_A | logical |  |
+| agrp_any_B | logical |  |
+| agrp_first_transect | logical |  |
+| agrp_first_transect_with_A | logical |  |
+| agrp_first_transect_with_B | logical |  |
+| agrp_first_transect_with_AB | logical |  |
+| agrp_transect_most_A | logical |  |
+| distance_distance | numeric |  |
+| distance_layer | character |  |
+| distance_annuli | character |  |
+| distance_obs | integer |  |
+| transect_filter | list |  |
+
+### prepared_analysis_data_lod
+
+| Column | Type | Description |
+|---|---|---|
+| id | character | Unique specimen identifier |
+| transect | character | Laser ablation transect identifier (L/R/C) |
+| river | character | River name |
+| site | character | Site name |
+| site_num | integer | Numeric site identifier |
+| species | character | Mussel species |
+| baseline_volume | numeric |  |
+| baseline_width | numeric | Shell width (mm) |
+| baseline_length | numeric | Shell length (mm) |
+| baseline_height | numeric | Shell height (mm) |
+| baseline_weight | numeric | Weight measurement (g) |
+| n_annuli | numeric |  |
+| drawer | numeric |  |
+| dead | numeric |  |
+| prop_weight_lost | numeric | Weight measurement (g) |
+| moribund | numeric |  |
+| final_status | ordered/factor |  |
+| agrp_any_A | logical |  |
+| agrp_any_B | logical |  |
+| agrp_first_transect | logical |  |
+| agrp_first_transect_with_A | logical |  |
+| agrp_first_transect_with_B | logical |  |
+| agrp_first_transect_with_AB | logical |  |
+| agrp_transect_most_A | logical |  |
+| lod_element | character |  |
+| lod_lod | numeric |  |
+| transect_filter | list |  |
+
+
+
+### Added from Prepare Analysis Data
+
+## Data Dictionary (Analysis Data)
+
+### prepared_analysis_data
+
+**Note**: Contains nested list columns: `chemistry, distance, lod`. These are exported as separate CSVs (e.g., `prepared_analysis_data_COLUMNNAME.csv`).
+
+| Column | Type | Description |
+|---|---|---|
+| id | character | Unique specimen identifier |
+| transect | character | Laser ablation transect identifier (L/R/C) |
+| river | character | River name |
+| site | character | Site name |
+| site_num | integer | Numeric site identifier |
+| species | character | Mussel species |
+| baseline_volume | numeric |  |
+| baseline_width | numeric | Shell width (mm) |
+| baseline_length | numeric | Shell length (mm) |
+| baseline_height | numeric | Shell height (mm) |
+| baseline_weight | numeric | Weight measurement (g) |
+| n_annuli | numeric |  |
+| drawer | numeric |  |
+| dead | numeric |  |
+| prop_weight_lost | numeric | Weight measurement (g) |
+| moribund | numeric |  |
+| final_status | ordered/factor |  |
+| agrp_any_A | logical |  |
+| agrp_any_B | logical |  |
+| agrp_first_transect | logical |  |
+| agrp_first_transect_with_A | logical |  |
+| agrp_first_transect_with_B | logical |  |
+| agrp_first_transect_with_AB | logical |  |
+| agrp_transect_most_A | logical |  |
+| chemistry | list |  |
+| distance | list | Distance along the transect (microns) |
+| lod | list | Lower Limit of Detection |
+| transect_filter | list |  |
+
+### prepared_analysis_data_distance
+
+| Column | Type | Description |
+|---|---|---|
+| id | character | Unique specimen identifier |
+| transect | character | Laser ablation transect identifier (L/R/C) |
+| river | character | River name |
+| site | character | Site name |
+| site_num | integer | Numeric site identifier |
+| species | character | Mussel species |
+| baseline_volume | numeric |  |
+| baseline_width | numeric | Shell width (mm) |
+| baseline_length | numeric | Shell length (mm) |
+| baseline_height | numeric | Shell height (mm) |
+| baseline_weight | numeric | Weight measurement (g) |
+| n_annuli | numeric |  |
+| drawer | numeric |  |
+| dead | numeric |  |
+| prop_weight_lost | numeric | Weight measurement (g) |
+| moribund | numeric |  |
+| final_status | ordered/factor |  |
+| agrp_any_A | logical |  |
+| agrp_any_B | logical |  |
+| agrp_first_transect | logical |  |
+| agrp_first_transect_with_A | logical |  |
+| agrp_first_transect_with_B | logical |  |
+| agrp_first_transect_with_AB | logical |  |
+| agrp_transect_most_A | logical |  |
+| distance_distance | numeric |  |
+| distance_layer | character |  |
+| distance_annuli | character |  |
+| distance_obs | integer |  |
+| transect_filter | list |  |
+
+### prepared_analysis_data_lod
+
+| Column | Type | Description |
+|---|---|---|
+| id | character | Unique specimen identifier |
+| transect | character | Laser ablation transect identifier (L/R/C) |
+| river | character | River name |
+| site | character | Site name |
+| site_num | integer | Numeric site identifier |
+| species | character | Mussel species |
+| baseline_volume | numeric |  |
+| baseline_width | numeric | Shell width (mm) |
+| baseline_length | numeric | Shell length (mm) |
+| baseline_height | numeric | Shell height (mm) |
+| baseline_weight | numeric | Weight measurement (g) |
+| n_annuli | numeric |  |
+| drawer | numeric |  |
+| dead | numeric |  |
+| prop_weight_lost | numeric | Weight measurement (g) |
+| moribund | numeric |  |
+| final_status | ordered/factor |  |
+| agrp_any_A | logical |  |
+| agrp_any_B | logical |  |
+| agrp_first_transect | logical |  |
+| agrp_first_transect_with_A | logical |  |
+| agrp_first_transect_with_B | logical |  |
+| agrp_first_transect_with_AB | logical |  |
+| agrp_transect_most_A | logical |  |
+| lod_element | character |  |
+| lod_lod | numeric |  |
+| transect_filter | list |  |
+
+
+
+### Added from Prepare Analysis Data
+
+## Data Dictionary (Analysis Data)
+
+### prepared_analysis_data
+
+**Note**: Contains nested list columns: `chemistry, distance, lod`. These are exported as separate CSVs (e.g., `prepared_analysis_data_COLUMNNAME.csv`).
+
+| Column | Type | Description |
+|---|---|---|
+| id | character | Unique specimen identifier |
+| transect | character | Laser ablation transect identifier (L/R/C) |
+| river | character | River name |
+| site | character | Site name |
+| site_num | integer | Numeric site identifier |
+| species | character | Mussel species |
+| baseline_volume | numeric |  |
+| baseline_width | numeric | Shell width (mm) |
+| baseline_length | numeric | Shell length (mm) |
+| baseline_height | numeric | Shell height (mm) |
+| baseline_weight | numeric | Weight measurement (g) |
+| n_annuli | numeric |  |
+| drawer | numeric |  |
+| dead | numeric |  |
+| prop_weight_lost | numeric | Weight measurement (g) |
+| moribund | numeric |  |
+| final_status | ordered/factor |  |
+| agrp_any_A | logical |  |
+| agrp_any_B | logical |  |
+| agrp_first_transect | logical |  |
+| agrp_first_transect_with_A | logical |  |
+| agrp_first_transect_with_B | logical |  |
+| agrp_first_transect_with_AB | logical |  |
+| agrp_transect_most_A | logical |  |
+| chemistry | list |  |
+| distance | list | Distance along the transect (microns) |
+| lod | list | Lower Limit of Detection |
+| transect_filter | list |  |
+
+### prepared_analysis_data_distance
+
+| Column | Type | Description |
+|---|---|---|
+| id | character | Unique specimen identifier |
+| transect | character | Laser ablation transect identifier (L/R/C) |
+| river | character | River name |
+| site | character | Site name |
+| site_num | integer | Numeric site identifier |
+| species | character | Mussel species |
+| baseline_volume | numeric |  |
+| baseline_width | numeric | Shell width (mm) |
+| baseline_length | numeric | Shell length (mm) |
+| baseline_height | numeric | Shell height (mm) |
+| baseline_weight | numeric | Weight measurement (g) |
+| n_annuli | numeric |  |
+| drawer | numeric |  |
+| dead | numeric |  |
+| prop_weight_lost | numeric | Weight measurement (g) |
+| moribund | numeric |  |
+| final_status | ordered/factor |  |
+| agrp_any_A | logical |  |
+| agrp_any_B | logical |  |
+| agrp_first_transect | logical |  |
+| agrp_first_transect_with_A | logical |  |
+| agrp_first_transect_with_B | logical |  |
+| agrp_first_transect_with_AB | logical |  |
+| agrp_transect_most_A | logical |  |
+| distance_distance | numeric |  |
+| distance_layer | character |  |
+| distance_annuli | character |  |
+| distance_obs | integer |  |
+| transect_filter | list |  |
+
+### prepared_analysis_data_lod
+
+| Column | Type | Description |
+|---|---|---|
+| id | character | Unique specimen identifier |
+| transect | character | Laser ablation transect identifier (L/R/C) |
+| river | character | River name |
+| site | character | Site name |
+| site_num | integer | Numeric site identifier |
+| species | character | Mussel species |
+| baseline_volume | numeric |  |
+| baseline_width | numeric | Shell width (mm) |
+| baseline_length | numeric | Shell length (mm) |
+| baseline_height | numeric | Shell height (mm) |
+| baseline_weight | numeric | Weight measurement (g) |
+| n_annuli | numeric |  |
+| drawer | numeric |  |
+| dead | numeric |  |
+| prop_weight_lost | numeric | Weight measurement (g) |
+| moribund | numeric |  |
+| final_status | ordered/factor |  |
+| agrp_any_A | logical |  |
+| agrp_any_B | logical |  |
+| agrp_first_transect | logical |  |
+| agrp_first_transect_with_A | logical |  |
+| agrp_first_transect_with_B | logical |  |
+| agrp_first_transect_with_AB | logical |  |
+| agrp_transect_most_A | logical |  |
+| lod_element | character |  |
+| lod_lod | numeric |  |
+| transect_filter | list |  |
+
+
+
+### Added from Prepare Analysis Data
+
+## Data Dictionary (Analysis Data)
+
+### prepared_analysis_data
+
+**Note**: Contains nested list columns: `chemistry, distance, lod`. These are exported as separate CSVs (e.g., `prepared_analysis_data_COLUMNNAME.csv`).
+
+| Column | Type | Description |
+|---|---|---|
+| id | character | Unique specimen identifier |
+| transect | character | Laser ablation transect identifier (L/R/C) |
+| river | character | River name |
+| site | character | Site name |
+| site_num | integer | Numeric site identifier |
+| species | character | Mussel species |
+| baseline_volume | numeric |  |
+| baseline_width | numeric | Shell width (mm) |
+| baseline_length | numeric | Shell length (mm) |
+| baseline_height | numeric | Shell height (mm) |
+| baseline_weight | numeric | Weight measurement (g) |
+| n_annuli | numeric |  |
+| drawer | numeric |  |
+| dead | numeric |  |
+| prop_weight_lost | numeric | Weight measurement (g) |
+| moribund | numeric |  |
+| final_status | ordered/factor |  |
+| agrp_any_A | logical |  |
+| agrp_any_B | logical |  |
+| agrp_first_transect | logical |  |
+| agrp_first_transect_with_A | logical |  |
+| agrp_first_transect_with_B | logical |  |
+| agrp_first_transect_with_AB | logical |  |
+| agrp_transect_most_A | logical |  |
+| chemistry | list |  |
+| distance | list | Distance along the transect (microns) |
+| lod | list | Lower Limit of Detection |
+| transect_filter | list |  |
+
+### prepared_analysis_data_distance
+
+| Column | Type | Description |
+|---|---|---|
+| id | character | Unique specimen identifier |
+| transect | character | Laser ablation transect identifier (L/R/C) |
+| river | character | River name |
+| site | character | Site name |
+| site_num | integer | Numeric site identifier |
+| species | character | Mussel species |
+| baseline_volume | numeric |  |
+| baseline_width | numeric | Shell width (mm) |
+| baseline_length | numeric | Shell length (mm) |
+| baseline_height | numeric | Shell height (mm) |
+| baseline_weight | numeric | Weight measurement (g) |
+| n_annuli | numeric |  |
+| drawer | numeric |  |
+| dead | numeric |  |
+| prop_weight_lost | numeric | Weight measurement (g) |
+| moribund | numeric |  |
+| final_status | ordered/factor |  |
+| agrp_any_A | logical |  |
+| agrp_any_B | logical |  |
+| agrp_first_transect | logical |  |
+| agrp_first_transect_with_A | logical |  |
+| agrp_first_transect_with_B | logical |  |
+| agrp_first_transect_with_AB | logical |  |
+| agrp_transect_most_A | logical |  |
+| distance_distance | numeric |  |
+| distance_layer | character |  |
+| distance_annuli | character |  |
+| distance_obs | integer |  |
+| transect_filter | list |  |
+
+### prepared_analysis_data_lod
+
+| Column | Type | Description |
+|---|---|---|
+| id | character | Unique specimen identifier |
+| transect | character | Laser ablation transect identifier (L/R/C) |
+| river | character | River name |
+| site | character | Site name |
+| site_num | integer | Numeric site identifier |
+| species | character | Mussel species |
+| baseline_volume | numeric |  |
+| baseline_width | numeric | Shell width (mm) |
+| baseline_length | numeric | Shell length (mm) |
+| baseline_height | numeric | Shell height (mm) |
+| baseline_weight | numeric | Weight measurement (g) |
+| n_annuli | numeric |  |
+| drawer | numeric |  |
+| dead | numeric |  |
+| prop_weight_lost | numeric | Weight measurement (g) |
+| moribund | numeric |  |
+| final_status | ordered/factor |  |
+| agrp_any_A | logical |  |
+| agrp_any_B | logical |  |
+| agrp_first_transect | logical |  |
+| agrp_first_transect_with_A | logical |  |
+| agrp_first_transect_with_B | logical |  |
+| agrp_first_transect_with_AB | logical |  |
+| agrp_transect_most_A | logical |  |
+| lod_element | character |  |
+| lod_lod | numeric |  |
+| transect_filter | list |  |
+
+
+
+### Added from Prepare Analysis Data
+
+## Data Dictionary (Analysis Data)
+
+### prepared_analysis_data
+
+**Note**: Contains nested list columns: `chemistry, distance, lod`. These are exported as separate CSVs (e.g., `prepared_analysis_data_COLUMNNAME.csv`).
+
+| Column | Type | Description |
+|---|---|---|
+| id | character | Unique specimen identifier |
+| transect | character | Laser ablation transect identifier (L/R/C) |
+| river | character | River name |
+| site | character | Site name |
+| site_num | integer | Numeric site identifier |
+| species | character | Mussel species |
+| baseline_volume | numeric |  |
+| baseline_width | numeric | Shell width (mm) |
+| baseline_length | numeric | Shell length (mm) |
+| baseline_height | numeric | Shell height (mm) |
+| baseline_weight | numeric | Weight measurement (g) |
+| n_annuli | numeric |  |
+| drawer | numeric |  |
+| dead | numeric |  |
+| prop_weight_lost | numeric | Weight measurement (g) |
+| moribund | numeric |  |
+| final_status | ordered/factor |  |
+| agrp_any_A | logical |  |
+| agrp_any_B | logical |  |
+| agrp_first_transect | logical |  |
+| agrp_first_transect_with_A | logical |  |
+| agrp_first_transect_with_B | logical |  |
+| agrp_first_transect_with_AB | logical |  |
+| agrp_transect_most_A | logical |  |
+| chemistry | list |  |
+| distance | list | Distance along the transect (microns) |
+| lod | list | Lower Limit of Detection |
+| transect_filter | list |  |
+
+### prepared_analysis_data_distance
+
+| Column | Type | Description |
+|---|---|---|
+| id | character | Unique specimen identifier |
+| transect | character | Laser ablation transect identifier (L/R/C) |
+| river | character | River name |
+| site | character | Site name |
+| site_num | integer | Numeric site identifier |
+| species | character | Mussel species |
+| baseline_volume | numeric |  |
+| baseline_width | numeric | Shell width (mm) |
+| baseline_length | numeric | Shell length (mm) |
+| baseline_height | numeric | Shell height (mm) |
+| baseline_weight | numeric | Weight measurement (g) |
+| n_annuli | numeric |  |
+| drawer | numeric |  |
+| dead | numeric |  |
+| prop_weight_lost | numeric | Weight measurement (g) |
+| moribund | numeric |  |
+| final_status | ordered/factor |  |
+| agrp_any_A | logical |  |
+| agrp_any_B | logical |  |
+| agrp_first_transect | logical |  |
+| agrp_first_transect_with_A | logical |  |
+| agrp_first_transect_with_B | logical |  |
+| agrp_first_transect_with_AB | logical |  |
+| agrp_transect_most_A | logical |  |
+| distance_distance | numeric |  |
+| distance_layer | character |  |
+| distance_annuli | character |  |
+| distance_obs | integer |  |
+| transect_filter | list |  |
+
+### prepared_analysis_data_lod
+
+| Column | Type | Description |
+|---|---|---|
+| id | character | Unique specimen identifier |
+| transect | character | Laser ablation transect identifier (L/R/C) |
+| river | character | River name |
+| site | character | Site name |
+| site_num | integer | Numeric site identifier |
+| species | character | Mussel species |
+| baseline_volume | numeric |  |
+| baseline_width | numeric | Shell width (mm) |
+| baseline_length | numeric | Shell length (mm) |
+| baseline_height | numeric | Shell height (mm) |
+| baseline_weight | numeric | Weight measurement (g) |
+| n_annuli | numeric |  |
+| drawer | numeric |  |
+| dead | numeric |  |
+| prop_weight_lost | numeric | Weight measurement (g) |
+| moribund | numeric |  |
+| final_status | ordered/factor |  |
+| agrp_any_A | logical |  |
+| agrp_any_B | logical |  |
+| agrp_first_transect | logical |  |
+| agrp_first_transect_with_A | logical |  |
+| agrp_first_transect_with_B | logical |  |
+| agrp_first_transect_with_AB | logical |  |
+| agrp_transect_most_A | logical |  |
+| lod_element | character |  |
+| lod_lod | numeric |  |
+| transect_filter | list |  |
+
+
+
+### Added from Prepare Analysis Data
+
+## Data Dictionary (Analysis Data)
+
+### prepared_analysis_data
+
+**Note**: Contains nested list columns: `chemistry, distance, lod`. These are exported as separate CSVs (e.g., `prepared_analysis_data_COLUMNNAME.csv`).
+
+| Column | Type | Description |
+|---|---|---|
+| id | character | Unique specimen identifier |
+| transect | character | Laser ablation transect identifier (L/R/C) |
+| river | character | River name |
+| site | character | Site name |
+| site_num | integer | Numeric site identifier |
+| species | character | Mussel species |
+| baseline_volume | numeric |  |
+| baseline_width | numeric | Shell width (mm) |
+| baseline_length | numeric | Shell length (mm) |
+| baseline_height | numeric | Shell height (mm) |
+| baseline_weight | numeric | Weight measurement (g) |
+| n_annuli | numeric |  |
+| drawer | numeric |  |
+| dead | numeric |  |
+| prop_weight_lost | numeric | Weight measurement (g) |
+| moribund | numeric |  |
+| final_status | ordered/factor |  |
+| agrp_any_A | logical |  |
+| agrp_any_B | logical |  |
+| agrp_first_transect | logical |  |
+| agrp_first_transect_with_A | logical |  |
+| agrp_first_transect_with_B | logical |  |
+| agrp_first_transect_with_AB | logical |  |
+| agrp_transect_most_A | logical |  |
+| chemistry | list |  |
+| distance | list | Distance along the transect (microns) |
+| lod | list | Lower Limit of Detection |
+| transect_filter | list |  |
+
+### prepared_analysis_data_distance
+
+| Column | Type | Description |
+|---|---|---|
+| id | character | Unique specimen identifier |
+| transect | character | Laser ablation transect identifier (L/R/C) |
+| river | character | River name |
+| site | character | Site name |
+| site_num | integer | Numeric site identifier |
+| species | character | Mussel species |
+| baseline_volume | numeric |  |
+| baseline_width | numeric | Shell width (mm) |
+| baseline_length | numeric | Shell length (mm) |
+| baseline_height | numeric | Shell height (mm) |
+| baseline_weight | numeric | Weight measurement (g) |
+| n_annuli | numeric |  |
+| drawer | numeric |  |
+| dead | numeric |  |
+| prop_weight_lost | numeric | Weight measurement (g) |
+| moribund | numeric |  |
+| final_status | ordered/factor |  |
+| agrp_any_A | logical |  |
+| agrp_any_B | logical |  |
+| agrp_first_transect | logical |  |
+| agrp_first_transect_with_A | logical |  |
+| agrp_first_transect_with_B | logical |  |
+| agrp_first_transect_with_AB | logical |  |
+| agrp_transect_most_A | logical |  |
+| distance_distance | numeric |  |
+| distance_layer | character |  |
+| distance_annuli | character |  |
+| distance_obs | integer |  |
+| transect_filter | list |  |
+
+### prepared_analysis_data_lod
+
+| Column | Type | Description |
+|---|---|---|
+| id | character | Unique specimen identifier |
+| transect | character | Laser ablation transect identifier (L/R/C) |
+| river | character | River name |
+| site | character | Site name |
+| site_num | integer | Numeric site identifier |
+| species | character | Mussel species |
+| baseline_volume | numeric |  |
+| baseline_width | numeric | Shell width (mm) |
+| baseline_length | numeric | Shell length (mm) |
+| baseline_height | numeric | Shell height (mm) |
+| baseline_weight | numeric | Weight measurement (g) |
+| n_annuli | numeric |  |
+| drawer | numeric |  |
+| dead | numeric |  |
+| prop_weight_lost | numeric | Weight measurement (g) |
+| moribund | numeric |  |
+| final_status | ordered/factor |  |
+| agrp_any_A | logical |  |
+| agrp_any_B | logical |  |
+| agrp_first_transect | logical |  |
+| agrp_first_transect_with_A | logical |  |
+| agrp_first_transect_with_B | logical |  |
+| agrp_first_transect_with_AB | logical |  |
+| agrp_transect_most_A | logical |  |
+| lod_element | character |  |
+| lod_lod | numeric |  |
+| transect_filter | list |  |
+
+
+
+### Added from Prepare Analysis Data
+
+## Data Dictionary (Analysis Data)
+
+### prepared_analysis_data
+
+**Note**: Contains nested list columns: `chemistry, distance, lod`. These are exported as separate CSVs (e.g., `prepared_analysis_data_COLUMNNAME.csv`).
+
+| Column | Type | Description |
+|---|---|---|
+| id | character | Unique specimen identifier |
+| transect | character | Laser ablation transect identifier (L/R/C) |
+| river | character | River name |
+| site | character | Site name |
+| site_num | integer | Numeric site identifier |
+| species | character | Mussel species |
+| baseline_volume | numeric |  |
+| baseline_width | numeric | Shell width (mm) |
+| baseline_length | numeric | Shell length (mm) |
+| baseline_height | numeric | Shell height (mm) |
+| baseline_weight | numeric | Weight measurement (g) |
+| n_annuli | numeric |  |
+| drawer | numeric |  |
+| dead | numeric |  |
+| prop_weight_lost | numeric | Weight measurement (g) |
+| moribund | numeric |  |
+| final_status | ordered/factor |  |
+| agrp_any_A | logical |  |
+| agrp_any_B | logical |  |
+| agrp_first_transect | logical |  |
+| agrp_first_transect_with_A | logical |  |
+| agrp_first_transect_with_B | logical |  |
+| agrp_first_transect_with_AB | logical |  |
+| agrp_transect_most_A | logical |  |
+| chemistry | list |  |
+| distance | list | Distance along the transect (microns) |
+| lod | list | Lower Limit of Detection |
+| transect_filter | list |  |
+
+### prepared_analysis_data_distance
+
+| Column | Type | Description |
+|---|---|---|
+| id | character | Unique specimen identifier |
+| transect | character | Laser ablation transect identifier (L/R/C) |
+| river | character | River name |
+| site | character | Site name |
+| site_num | integer | Numeric site identifier |
+| species | character | Mussel species |
+| baseline_volume | numeric |  |
+| baseline_width | numeric | Shell width (mm) |
+| baseline_length | numeric | Shell length (mm) |
+| baseline_height | numeric | Shell height (mm) |
+| baseline_weight | numeric | Weight measurement (g) |
+| n_annuli | numeric |  |
+| drawer | numeric |  |
+| dead | numeric |  |
+| prop_weight_lost | numeric | Weight measurement (g) |
+| moribund | numeric |  |
+| final_status | ordered/factor |  |
+| agrp_any_A | logical |  |
+| agrp_any_B | logical |  |
+| agrp_first_transect | logical |  |
+| agrp_first_transect_with_A | logical |  |
+| agrp_first_transect_with_B | logical |  |
+| agrp_first_transect_with_AB | logical |  |
+| agrp_transect_most_A | logical |  |
+| distance_distance | numeric |  |
+| distance_layer | character |  |
+| distance_annuli | character |  |
+| distance_obs | integer |  |
+| transect_filter | list |  |
+
+### prepared_analysis_data_lod
+
+| Column | Type | Description |
+|---|---|---|
+| id | character | Unique specimen identifier |
+| transect | character | Laser ablation transect identifier (L/R/C) |
+| river | character | River name |
+| site | character | Site name |
+| site_num | integer | Numeric site identifier |
+| species | character | Mussel species |
+| baseline_volume | numeric |  |
+| baseline_width | numeric | Shell width (mm) |
+| baseline_length | numeric | Shell length (mm) |
+| baseline_height | numeric | Shell height (mm) |
+| baseline_weight | numeric | Weight measurement (g) |
+| n_annuli | numeric |  |
+| drawer | numeric |  |
+| dead | numeric |  |
+| prop_weight_lost | numeric | Weight measurement (g) |
+| moribund | numeric |  |
+| final_status | ordered/factor |  |
+| agrp_any_A | logical |  |
+| agrp_any_B | logical |  |
+| agrp_first_transect | logical |  |
+| agrp_first_transect_with_A | logical |  |
+| agrp_first_transect_with_B | logical |  |
+| agrp_first_transect_with_AB | logical |  |
+| agrp_transect_most_A | logical |  |
+| lod_element | character |  |
+| lod_lod | numeric |  |
+| transect_filter | list |  |
+
+
+
+### Added from Prepare Analysis Data
+
+## Data Dictionary (Analysis Data)
+
+### prepared_analysis_data
+
+**Note**: Contains nested list columns: `chemistry, distance, lod`. These are exported as separate CSVs (e.g., `prepared_analysis_data_COLUMNNAME.csv`).
+
+| Column | Type | Description |
+|---|---|---|
+| id | character | Unique specimen identifier |
+| transect | character | Laser ablation transect identifier (L/R/C) |
+| river | character | River name |
+| site | character | Site name |
+| site_num | integer | Numeric site identifier |
+| species | character | Mussel species |
+| baseline_volume | numeric |  |
+| baseline_width | numeric | Shell width (mm) |
+| baseline_length | numeric | Shell length (mm) |
+| baseline_height | numeric | Shell height (mm) |
+| baseline_weight | numeric | Weight measurement (g) |
+| n_annuli | numeric |  |
+| drawer | numeric |  |
+| dead | numeric |  |
+| prop_weight_lost | numeric | Weight measurement (g) |
+| moribund | numeric |  |
+| final_status | ordered/factor |  |
+| agrp_any_A | logical |  |
+| agrp_any_B | logical |  |
+| agrp_first_transect | logical |  |
+| agrp_first_transect_with_A | logical |  |
+| agrp_first_transect_with_B | logical |  |
+| agrp_first_transect_with_AB | logical |  |
+| agrp_transect_most_A | logical |  |
+| chemistry | list |  |
+| distance | list | Distance along the transect (microns) |
+| lod | list | Lower Limit of Detection |
+| transect_filter | list |  |
+
+### prepared_analysis_data_distance
+
+| Column | Type | Description |
+|---|---|---|
+| id | character | Unique specimen identifier |
+| transect | character | Laser ablation transect identifier (L/R/C) |
+| river | character | River name |
+| site | character | Site name |
+| site_num | integer | Numeric site identifier |
+| species | character | Mussel species |
+| baseline_volume | numeric |  |
+| baseline_width | numeric | Shell width (mm) |
+| baseline_length | numeric | Shell length (mm) |
+| baseline_height | numeric | Shell height (mm) |
+| baseline_weight | numeric | Weight measurement (g) |
+| n_annuli | numeric |  |
+| drawer | numeric |  |
+| dead | numeric |  |
+| prop_weight_lost | numeric | Weight measurement (g) |
+| moribund | numeric |  |
+| final_status | ordered/factor |  |
+| agrp_any_A | logical |  |
+| agrp_any_B | logical |  |
+| agrp_first_transect | logical |  |
+| agrp_first_transect_with_A | logical |  |
+| agrp_first_transect_with_B | logical |  |
+| agrp_first_transect_with_AB | logical |  |
+| agrp_transect_most_A | logical |  |
+| distance_distance | numeric |  |
+| distance_layer | character |  |
+| distance_annuli | character |  |
+| distance_obs | integer |  |
+| transect_filter | list |  |
+
+### prepared_analysis_data_lod
+
+| Column | Type | Description |
+|---|---|---|
+| id | character | Unique specimen identifier |
+| transect | character | Laser ablation transect identifier (L/R/C) |
+| river | character | River name |
+| site | character | Site name |
+| site_num | integer | Numeric site identifier |
+| species | character | Mussel species |
+| baseline_volume | numeric |  |
+| baseline_width | numeric | Shell width (mm) |
+| baseline_length | numeric | Shell length (mm) |
+| baseline_height | numeric | Shell height (mm) |
+| baseline_weight | numeric | Weight measurement (g) |
+| n_annuli | numeric |  |
+| drawer | numeric |  |
+| dead | numeric |  |
+| prop_weight_lost | numeric | Weight measurement (g) |
+| moribund | numeric |  |
+| final_status | ordered/factor |  |
+| agrp_any_A | logical |  |
+| agrp_any_B | logical |  |
+| agrp_first_transect | logical |  |
+| agrp_first_transect_with_A | logical |  |
+| agrp_first_transect_with_B | logical |  |
+| agrp_first_transect_with_AB | logical |  |
+| agrp_transect_most_A | logical |  |
+| lod_element | character |  |
+| lod_lod | numeric |  |
+| transect_filter | list |  |
+
+
+
+### Added from Prepare Analysis Data
+
+## Data Dictionary (Analysis Data)
+
+### prepared_analysis_data
+
+**Note**: Contains nested list columns: `chemistry, distance, lod`. These are exported as separate CSVs (e.g., `prepared_analysis_data_COLUMNNAME.csv`).
+
+| Column | Type | Description |
+|---|---|---|
+| id | character | Unique specimen identifier |
+| transect | character | Laser ablation transect identifier (L/R/C) |
+| river | character | River name |
+| site | character | Site name |
+| site_num | integer | Numeric site identifier |
+| species | character | Mussel species |
+| baseline_volume | numeric |  |
+| baseline_width | numeric | Shell width (mm) |
+| baseline_length | numeric | Shell length (mm) |
+| baseline_height | numeric | Shell height (mm) |
+| baseline_weight | numeric | Weight measurement (g) |
+| n_annuli | numeric |  |
+| drawer | numeric |  |
+| dead | numeric |  |
+| prop_weight_lost | numeric | Weight measurement (g) |
+| moribund | numeric |  |
+| final_status | ordered/factor |  |
+| agrp_any_A | logical |  |
+| agrp_any_B | logical |  |
+| agrp_first_transect | logical |  |
+| agrp_first_transect_with_A | logical |  |
+| agrp_first_transect_with_B | logical |  |
+| agrp_first_transect_with_AB | logical |  |
+| agrp_transect_most_A | logical |  |
+| chemistry | list |  |
+| distance | list | Distance along the transect (microns) |
+| lod | list | Lower Limit of Detection |
+| transect_filter | list |  |
+
+### prepared_analysis_data_distance
+
+| Column | Type | Description |
+|---|---|---|
+| id | character | Unique specimen identifier |
+| transect | character | Laser ablation transect identifier (L/R/C) |
+| river | character | River name |
+| site | character | Site name |
+| site_num | integer | Numeric site identifier |
+| species | character | Mussel species |
+| baseline_volume | numeric |  |
+| baseline_width | numeric | Shell width (mm) |
+| baseline_length | numeric | Shell length (mm) |
+| baseline_height | numeric | Shell height (mm) |
+| baseline_weight | numeric | Weight measurement (g) |
+| n_annuli | numeric |  |
+| drawer | numeric |  |
+| dead | numeric |  |
+| prop_weight_lost | numeric | Weight measurement (g) |
+| moribund | numeric |  |
+| final_status | ordered/factor |  |
+| agrp_any_A | logical |  |
+| agrp_any_B | logical |  |
+| agrp_first_transect | logical |  |
+| agrp_first_transect_with_A | logical |  |
+| agrp_first_transect_with_B | logical |  |
+| agrp_first_transect_with_AB | logical |  |
+| agrp_transect_most_A | logical |  |
+| distance_distance | numeric |  |
+| distance_layer | character |  |
+| distance_annuli | character |  |
+| distance_obs | integer |  |
+| transect_filter | list |  |
+
+### prepared_analysis_data_lod
+
+| Column | Type | Description |
+|---|---|---|
+| id | character | Unique specimen identifier |
+| transect | character | Laser ablation transect identifier (L/R/C) |
+| river | character | River name |
+| site | character | Site name |
+| site_num | integer | Numeric site identifier |
+| species | character | Mussel species |
+| baseline_volume | numeric |  |
+| baseline_width | numeric | Shell width (mm) |
+| baseline_length | numeric | Shell length (mm) |
+| baseline_height | numeric | Shell height (mm) |
+| baseline_weight | numeric | Weight measurement (g) |
+| n_annuli | numeric |  |
+| drawer | numeric |  |
+| dead | numeric |  |
+| prop_weight_lost | numeric | Weight measurement (g) |
+| moribund | numeric |  |
+| final_status | ordered/factor |  |
+| agrp_any_A | logical |  |
+| agrp_any_B | logical |  |
+| agrp_first_transect | logical |  |
+| agrp_first_transect_with_A | logical |  |
+| agrp_first_transect_with_B | logical |  |
+| agrp_first_transect_with_AB | logical |  |
+| agrp_transect_most_A | logical |  |
+| lod_element | character |  |
+| lod_lod | numeric |  |
+| transect_filter | list |  |
+
+
+
+### Added from Prepare Analysis Data
+
+## Data Dictionary (Analysis Data)
+
+### prepared_analysis_data
+
+**Note**: Contains nested list columns: `chemistry, distance, lod`. These are exported as separate CSVs (e.g., `prepared_analysis_data_COLUMNNAME.csv`).
+
+| Column | Type | Description |
+|---|---|---|
+| id | character | Unique specimen identifier |
+| transect | character | Laser ablation transect identifier (L/R/C) |
+| river | character | River name |
+| site | character | Site name |
+| site_num | integer | Numeric site identifier |
+| species | character | Mussel species |
+| baseline_volume | numeric |  |
+| baseline_width | numeric | Shell width (mm) |
+| baseline_length | numeric | Shell length (mm) |
+| baseline_height | numeric | Shell height (mm) |
+| baseline_weight | numeric | Weight measurement (g) |
+| n_annuli | numeric |  |
+| drawer | numeric |  |
+| dead | numeric |  |
+| prop_weight_lost | numeric | Weight measurement (g) |
+| moribund | numeric |  |
+| final_status | ordered/factor |  |
+| agrp_any_A | logical |  |
+| agrp_any_B | logical |  |
+| agrp_first_transect | logical |  |
+| agrp_first_transect_with_A | logical |  |
+| agrp_first_transect_with_B | logical |  |
+| agrp_first_transect_with_AB | logical |  |
+| agrp_transect_most_A | logical |  |
+| chemistry | list |  |
+| distance | list | Distance along the transect (microns) |
+| lod | list | Lower Limit of Detection |
+| transect_filter | list |  |
+
+### prepared_analysis_data_distance
+
+| Column | Type | Description |
+|---|---|---|
+| id | character | Unique specimen identifier |
+| transect | character | Laser ablation transect identifier (L/R/C) |
+| river | character | River name |
+| site | character | Site name |
+| site_num | integer | Numeric site identifier |
+| species | character | Mussel species |
+| baseline_volume | numeric |  |
+| baseline_width | numeric | Shell width (mm) |
+| baseline_length | numeric | Shell length (mm) |
+| baseline_height | numeric | Shell height (mm) |
+| baseline_weight | numeric | Weight measurement (g) |
+| n_annuli | numeric |  |
+| drawer | numeric |  |
+| dead | numeric |  |
+| prop_weight_lost | numeric | Weight measurement (g) |
+| moribund | numeric |  |
+| final_status | ordered/factor |  |
+| agrp_any_A | logical |  |
+| agrp_any_B | logical |  |
+| agrp_first_transect | logical |  |
+| agrp_first_transect_with_A | logical |  |
+| agrp_first_transect_with_B | logical |  |
+| agrp_first_transect_with_AB | logical |  |
+| agrp_transect_most_A | logical |  |
+| distance_distance | numeric |  |
+| distance_layer | character |  |
+| distance_annuli | character |  |
+| distance_obs | integer |  |
+| transect_filter | list |  |
+
+### prepared_analysis_data_lod
+
+| Column | Type | Description |
+|---|---|---|
+| id | character | Unique specimen identifier |
+| transect | character | Laser ablation transect identifier (L/R/C) |
+| river | character | River name |
+| site | character | Site name |
+| site_num | integer | Numeric site identifier |
+| species | character | Mussel species |
+| baseline_volume | numeric |  |
+| baseline_width | numeric | Shell width (mm) |
+| baseline_length | numeric | Shell length (mm) |
+| baseline_height | numeric | Shell height (mm) |
+| baseline_weight | numeric | Weight measurement (g) |
+| n_annuli | numeric |  |
+| drawer | numeric |  |
+| dead | numeric |  |
+| prop_weight_lost | numeric | Weight measurement (g) |
+| moribund | numeric |  |
+| final_status | ordered/factor |  |
+| agrp_any_A | logical |  |
+| agrp_any_B | logical |  |
+| agrp_first_transect | logical |  |
+| agrp_first_transect_with_A | logical |  |
+| agrp_first_transect_with_B | logical |  |
+| agrp_first_transect_with_AB | logical |  |
+| agrp_transect_most_A | logical |  |
+| lod_element | character |  |
+| lod_lod | numeric |  |
+| transect_filter | list |  |
+
+
+
+### Added from Prepare Analysis Data
+
+## Data Dictionary (Analysis Data)
+
+### prepared_analysis_data
+
+**Note**: Contains nested list columns: `chemistry, distance, lod`. These are exported as separate CSVs (e.g., `prepared_analysis_data_COLUMNNAME.csv`).
+
+| Column | Type | Description |
+|---|---|---|
+| id | character | Unique specimen identifier |
+| transect | character | Laser ablation transect identifier (L/R/C) |
+| river | character | River name |
+| site | character | Site name |
+| site_num | integer | Numeric site identifier |
+| species | character | Mussel species |
+| baseline_volume | numeric |  |
+| baseline_width | numeric | Shell width (mm) |
+| baseline_length | numeric | Shell length (mm) |
+| baseline_height | numeric | Shell height (mm) |
+| baseline_weight | numeric | Weight measurement (g) |
+| n_annuli | numeric |  |
+| drawer | numeric |  |
+| dead | numeric |  |
+| prop_weight_lost | numeric | Weight measurement (g) |
+| moribund | numeric |  |
+| final_status | ordered/factor |  |
+| agrp_any_A | logical |  |
+| agrp_any_B | logical |  |
+| agrp_first_transect | logical |  |
+| agrp_first_transect_with_A | logical |  |
+| agrp_first_transect_with_B | logical |  |
+| agrp_first_transect_with_AB | logical |  |
+| agrp_transect_most_A | logical |  |
+| chemistry | list |  |
+| distance | list | Distance along the transect (microns) |
+| lod | list | Lower Limit of Detection |
+| transect_filter | list |  |
+
+### prepared_analysis_data_distance
+
+| Column | Type | Description |
+|---|---|---|
+| id | character | Unique specimen identifier |
+| transect | character | Laser ablation transect identifier (L/R/C) |
+| river | character | River name |
+| site | character | Site name |
+| site_num | integer | Numeric site identifier |
+| species | character | Mussel species |
+| baseline_volume | numeric |  |
+| baseline_width | numeric | Shell width (mm) |
+| baseline_length | numeric | Shell length (mm) |
+| baseline_height | numeric | Shell height (mm) |
+| baseline_weight | numeric | Weight measurement (g) |
+| n_annuli | numeric |  |
+| drawer | numeric |  |
+| dead | numeric |  |
+| prop_weight_lost | numeric | Weight measurement (g) |
+| moribund | numeric |  |
+| final_status | ordered/factor |  |
+| agrp_any_A | logical |  |
+| agrp_any_B | logical |  |
+| agrp_first_transect | logical |  |
+| agrp_first_transect_with_A | logical |  |
+| agrp_first_transect_with_B | logical |  |
+| agrp_first_transect_with_AB | logical |  |
+| agrp_transect_most_A | logical |  |
+| distance_distance | numeric |  |
+| distance_layer | character |  |
+| distance_annuli | character |  |
+| distance_obs | integer |  |
+| transect_filter | list |  |
+
+### prepared_analysis_data_lod
+
+| Column | Type | Description |
+|---|---|---|
+| id | character | Unique specimen identifier |
+| transect | character | Laser ablation transect identifier (L/R/C) |
+| river | character | River name |
+| site | character | Site name |
+| site_num | integer | Numeric site identifier |
+| species | character | Mussel species |
+| baseline_volume | numeric |  |
+| baseline_width | numeric | Shell width (mm) |
+| baseline_length | numeric | Shell length (mm) |
+| baseline_height | numeric | Shell height (mm) |
+| baseline_weight | numeric | Weight measurement (g) |
+| n_annuli | numeric |  |
+| drawer | numeric |  |
+| dead | numeric |  |
+| prop_weight_lost | numeric | Weight measurement (g) |
+| moribund | numeric |  |
+| final_status | ordered/factor |  |
+| agrp_any_A | logical |  |
+| agrp_any_B | logical |  |
+| agrp_first_transect | logical |  |
+| agrp_first_transect_with_A | logical |  |
+| agrp_first_transect_with_B | logical |  |
+| agrp_first_transect_with_AB | logical |  |
+| agrp_transect_most_A | logical |  |
+| lod_element | character |  |
+| lod_lod | numeric |  |
+| transect_filter | list |  |
+
+
+
+### Added from Prepare Analysis Data
+
+## Data Dictionary (Analysis Data)
+
+### prepared_analysis_data
+
+**Note**: Contains nested list columns: `chemistry, distance, lod`. These are exported as separate CSVs (e.g., `prepared_analysis_data_COLUMNNAME.csv`).
+
+| Column | Type | Description |
+|---|---|---|
+| id | character | Unique specimen identifier |
+| transect | character | Laser ablation transect identifier (L/R/C) |
+| river | character | River name |
+| site | character | Site name |
+| site_num | integer | Numeric site identifier |
+| species | character | Mussel species |
+| baseline_volume | numeric |  |
+| baseline_width | numeric | Shell width (mm) |
+| baseline_length | numeric | Shell length (mm) |
+| baseline_height | numeric | Shell height (mm) |
+| baseline_weight | numeric | Weight measurement (g) |
+| n_annuli | numeric |  |
+| drawer | numeric |  |
+| dead | numeric |  |
+| prop_weight_lost | numeric | Weight measurement (g) |
+| moribund | numeric |  |
+| final_status | ordered/factor |  |
+| agrp_any_A | logical |  |
+| agrp_any_B | logical |  |
+| agrp_first_transect | logical |  |
+| agrp_first_transect_with_A | logical |  |
+| agrp_first_transect_with_B | logical |  |
+| agrp_first_transect_with_AB | logical |  |
+| agrp_transect_most_A | logical |  |
+| chemistry | list |  |
+| distance | list | Distance along the transect (microns) |
+| lod | list | Lower Limit of Detection |
+| transect_filter | list |  |
+
+### prepared_analysis_data_distance
+
+| Column | Type | Description |
+|---|---|---|
+| id | character | Unique specimen identifier |
+| transect | character | Laser ablation transect identifier (L/R/C) |
+| river | character | River name |
+| site | character | Site name |
+| site_num | integer | Numeric site identifier |
+| species | character | Mussel species |
+| baseline_volume | numeric |  |
+| baseline_width | numeric | Shell width (mm) |
+| baseline_length | numeric | Shell length (mm) |
+| baseline_height | numeric | Shell height (mm) |
+| baseline_weight | numeric | Weight measurement (g) |
+| n_annuli | numeric |  |
+| drawer | numeric |  |
+| dead | numeric |  |
+| prop_weight_lost | numeric | Weight measurement (g) |
+| moribund | numeric |  |
+| final_status | ordered/factor |  |
+| agrp_any_A | logical |  |
+| agrp_any_B | logical |  |
+| agrp_first_transect | logical |  |
+| agrp_first_transect_with_A | logical |  |
+| agrp_first_transect_with_B | logical |  |
+| agrp_first_transect_with_AB | logical |  |
+| agrp_transect_most_A | logical |  |
+| distance_distance | numeric |  |
+| distance_layer | character |  |
+| distance_annuli | character |  |
+| distance_obs | integer |  |
+| transect_filter | list |  |
+
+### prepared_analysis_data_lod
+
+| Column | Type | Description |
+|---|---|---|
+| id | character | Unique specimen identifier |
+| transect | character | Laser ablation transect identifier (L/R/C) |
+| river | character | River name |
+| site | character | Site name |
+| site_num | integer | Numeric site identifier |
+| species | character | Mussel species |
+| baseline_volume | numeric |  |
+| baseline_width | numeric | Shell width (mm) |
+| baseline_length | numeric | Shell length (mm) |
+| baseline_height | numeric | Shell height (mm) |
+| baseline_weight | numeric | Weight measurement (g) |
+| n_annuli | numeric |  |
+| drawer | numeric |  |
+| dead | numeric |  |
+| prop_weight_lost | numeric | Weight measurement (g) |
+| moribund | numeric |  |
+| final_status | ordered/factor |  |
+| agrp_any_A | logical |  |
+| agrp_any_B | logical |  |
+| agrp_first_transect | logical |  |
+| agrp_first_transect_with_A | logical |  |
+| agrp_first_transect_with_B | logical |  |
+| agrp_first_transect_with_AB | logical |  |
+| agrp_transect_most_A | logical |  |
+| lod_element | character |  |
+| lod_lod | numeric |  |
+| transect_filter | list |  |
+
+
+
+### Added from Prepare Analysis Data
+
+## Data Dictionary (Analysis Data)
+
+### prepared_analysis_data
+
+**Note**: Contains nested list columns: `chemistry, distance, lod`. These are exported as separate CSVs (e.g., `prepared_analysis_data_COLUMNNAME.csv`).
+
+| Column | Type | Description |
+|---|---|---|
+| id | character | Unique specimen identifier |
+| transect | character | Laser ablation transect identifier (L/R/C) |
+| river | character | River name |
+| site | character | Site name |
+| site_num | integer | Numeric site identifier |
+| species | character | Mussel species |
+| baseline_volume | numeric |  |
+| baseline_width | numeric | Shell width (mm) |
+| baseline_length | numeric | Shell length (mm) |
+| baseline_height | numeric | Shell height (mm) |
+| baseline_weight | numeric | Weight measurement (g) |
+| n_annuli | numeric |  |
+| drawer | numeric |  |
+| dead | numeric |  |
+| prop_weight_lost | numeric | Weight measurement (g) |
+| moribund | numeric |  |
+| final_status | ordered/factor |  |
+| agrp_any_A | logical |  |
+| agrp_any_B | logical |  |
+| agrp_first_transect | logical |  |
+| agrp_first_transect_with_A | logical |  |
+| agrp_first_transect_with_B | logical |  |
+| agrp_first_transect_with_AB | logical |  |
+| agrp_transect_most_A | logical |  |
+| chemistry | list |  |
+| distance | list | Distance along the transect (microns) |
+| lod | list | Lower Limit of Detection |
+| transect_filter | list |  |
+
+### prepared_analysis_data_distance
+
+| Column | Type | Description |
+|---|---|---|
+| id | character | Unique specimen identifier |
+| transect | character | Laser ablation transect identifier (L/R/C) |
+| river | character | River name |
+| site | character | Site name |
+| site_num | integer | Numeric site identifier |
+| species | character | Mussel species |
+| baseline_volume | numeric |  |
+| baseline_width | numeric | Shell width (mm) |
+| baseline_length | numeric | Shell length (mm) |
+| baseline_height | numeric | Shell height (mm) |
+| baseline_weight | numeric | Weight measurement (g) |
+| n_annuli | numeric |  |
+| drawer | numeric |  |
+| dead | numeric |  |
+| prop_weight_lost | numeric | Weight measurement (g) |
+| moribund | numeric |  |
+| final_status | ordered/factor |  |
+| agrp_any_A | logical |  |
+| agrp_any_B | logical |  |
+| agrp_first_transect | logical |  |
+| agrp_first_transect_with_A | logical |  |
+| agrp_first_transect_with_B | logical |  |
+| agrp_first_transect_with_AB | logical |  |
+| agrp_transect_most_A | logical |  |
+| distance_distance | numeric |  |
+| distance_layer | character |  |
+| distance_annuli | character |  |
+| distance_obs | integer |  |
+| transect_filter | list |  |
+
+### prepared_analysis_data_lod
+
+| Column | Type | Description |
+|---|---|---|
+| id | character | Unique specimen identifier |
+| transect | character | Laser ablation transect identifier (L/R/C) |
+| river | character | River name |
+| site | character | Site name |
+| site_num | integer | Numeric site identifier |
+| species | character | Mussel species |
+| baseline_volume | numeric |  |
+| baseline_width | numeric | Shell width (mm) |
+| baseline_length | numeric | Shell length (mm) |
+| baseline_height | numeric | Shell height (mm) |
+| baseline_weight | numeric | Weight measurement (g) |
+| n_annuli | numeric |  |
+| drawer | numeric |  |
+| dead | numeric |  |
+| prop_weight_lost | numeric | Weight measurement (g) |
+| moribund | numeric |  |
+| final_status | ordered/factor |  |
+| agrp_any_A | logical |  |
+| agrp_any_B | logical |  |
+| agrp_first_transect | logical |  |
+| agrp_first_transect_with_A | logical |  |
+| agrp_first_transect_with_B | logical |  |
+| agrp_first_transect_with_AB | logical |  |
+| agrp_transect_most_A | logical |  |
+| lod_element | character |  |
+| lod_lod | numeric |  |
+| transect_filter | list |  |
+
+
+
+### Added from Prepare Analysis Data
+
+## Data Dictionary (Analysis Data)
+
+### prepared_analysis_data
+
+**Note**: Contains nested list columns: `chemistry, distance, lod`. These are exported as separate CSVs (e.g., `prepared_analysis_data_COLUMNNAME.csv`).
+
+| Column | Type | Description |
+|---|---|---|
+| id | character | Unique specimen identifier |
+| transect | character | Laser ablation transect identifier (L/R/C) |
+| river | character | River name |
+| site | character | Site name |
+| site_num | integer | Numeric site identifier |
+| species | character | Mussel species |
+| baseline_volume | numeric |  |
+| baseline_width | numeric | Shell width (mm) |
+| baseline_length | numeric | Shell length (mm) |
+| baseline_height | numeric | Shell height (mm) |
+| baseline_weight | numeric | Weight measurement (g) |
+| n_annuli | numeric |  |
+| drawer | numeric |  |
+| dead | numeric |  |
+| prop_weight_lost | numeric | Weight measurement (g) |
+| moribund | numeric |  |
+| final_status | ordered/factor |  |
+| agrp_any_A | logical |  |
+| agrp_any_B | logical |  |
+| agrp_first_transect | logical |  |
+| agrp_first_transect_with_A | logical |  |
+| agrp_first_transect_with_B | logical |  |
+| agrp_first_transect_with_AB | logical |  |
+| agrp_transect_most_A | logical |  |
+| chemistry | list |  |
+| distance | list | Distance along the transect (microns) |
+| lod | list | Lower Limit of Detection |
+| transect_filter | list |  |
+
+### prepared_analysis_data_distance
+
+| Column | Type | Description |
+|---|---|---|
+| id | character | Unique specimen identifier |
+| transect | character | Laser ablation transect identifier (L/R/C) |
+| river | character | River name |
+| site | character | Site name |
+| site_num | integer | Numeric site identifier |
+| species | character | Mussel species |
+| baseline_volume | numeric |  |
+| baseline_width | numeric | Shell width (mm) |
+| baseline_length | numeric | Shell length (mm) |
+| baseline_height | numeric | Shell height (mm) |
+| baseline_weight | numeric | Weight measurement (g) |
+| n_annuli | numeric |  |
+| drawer | numeric |  |
+| dead | numeric |  |
+| prop_weight_lost | numeric | Weight measurement (g) |
+| moribund | numeric |  |
+| final_status | ordered/factor |  |
+| agrp_any_A | logical |  |
+| agrp_any_B | logical |  |
+| agrp_first_transect | logical |  |
+| agrp_first_transect_with_A | logical |  |
+| agrp_first_transect_with_B | logical |  |
+| agrp_first_transect_with_AB | logical |  |
+| agrp_transect_most_A | logical |  |
+| distance_distance | numeric |  |
+| distance_layer | character |  |
+| distance_annuli | character |  |
+| distance_obs | integer |  |
+| transect_filter | list |  |
+
+### prepared_analysis_data_lod
+
+| Column | Type | Description |
+|---|---|---|
+| id | character | Unique specimen identifier |
+| transect | character | Laser ablation transect identifier (L/R/C) |
+| river | character | River name |
+| site | character | Site name |
+| site_num | integer | Numeric site identifier |
+| species | character | Mussel species |
+| baseline_volume | numeric |  |
+| baseline_width | numeric | Shell width (mm) |
+| baseline_length | numeric | Shell length (mm) |
+| baseline_height | numeric | Shell height (mm) |
+| baseline_weight | numeric | Weight measurement (g) |
+| n_annuli | numeric |  |
+| drawer | numeric |  |
+| dead | numeric |  |
+| prop_weight_lost | numeric | Weight measurement (g) |
+| moribund | numeric |  |
+| final_status | ordered/factor |  |
+| agrp_any_A | logical |  |
+| agrp_any_B | logical |  |
+| agrp_first_transect | logical |  |
+| agrp_first_transect_with_A | logical |  |
+| agrp_first_transect_with_B | logical |  |
+| agrp_first_transect_with_AB | logical |  |
+| agrp_transect_most_A | logical |  |
+| lod_element | character |  |
+| lod_lod | numeric |  |
+| transect_filter | list |  |
+
+
+
+### Added from Prepare Analysis Data
+
+## Data Dictionary (Analysis Data)
+
+### prepared_analysis_data
+
+**Note**: Contains nested list columns: `chemistry, distance, lod`. These are exported as separate CSVs (e.g., `prepared_analysis_data_COLUMNNAME.csv`).
+
+| Column | Type | Description |
+|---|---|---|
+| id | character | Unique specimen identifier |
+| transect | character | Laser ablation transect identifier (L/R/C) |
+| river | character | River name |
+| site | character | Site name |
+| site_num | integer | Numeric site identifier |
+| species | character | Mussel species |
+| baseline_volume | numeric |  |
+| baseline_width | numeric | Shell width (mm) |
+| baseline_length | numeric | Shell length (mm) |
+| baseline_height | numeric | Shell height (mm) |
+| baseline_weight | numeric | Weight measurement (g) |
+| n_annuli | numeric |  |
+| drawer | numeric |  |
+| dead | numeric |  |
+| prop_weight_lost | numeric | Weight measurement (g) |
+| moribund | numeric |  |
+| final_status | ordered/factor |  |
+| agrp_any_A | logical |  |
+| agrp_any_B | logical |  |
+| agrp_first_transect | logical |  |
+| agrp_first_transect_with_A | logical |  |
+| agrp_first_transect_with_B | logical |  |
+| agrp_first_transect_with_AB | logical |  |
+| agrp_transect_most_A | logical |  |
+| chemistry | list |  |
+| distance | list | Distance along the transect (microns) |
+| lod | list | Lower Limit of Detection |
+| transect_filter | list |  |
+
+### prepared_analysis_data_distance
+
+| Column | Type | Description |
+|---|---|---|
+| id | character | Unique specimen identifier |
+| transect | character | Laser ablation transect identifier (L/R/C) |
+| river | character | River name |
+| site | character | Site name |
+| site_num | integer | Numeric site identifier |
+| species | character | Mussel species |
+| baseline_volume | numeric |  |
+| baseline_width | numeric | Shell width (mm) |
+| baseline_length | numeric | Shell length (mm) |
+| baseline_height | numeric | Shell height (mm) |
+| baseline_weight | numeric | Weight measurement (g) |
+| n_annuli | numeric |  |
+| drawer | numeric |  |
+| dead | numeric |  |
+| prop_weight_lost | numeric | Weight measurement (g) |
+| moribund | numeric |  |
+| final_status | ordered/factor |  |
+| agrp_any_A | logical |  |
+| agrp_any_B | logical |  |
+| agrp_first_transect | logical |  |
+| agrp_first_transect_with_A | logical |  |
+| agrp_first_transect_with_B | logical |  |
+| agrp_first_transect_with_AB | logical |  |
+| agrp_transect_most_A | logical |  |
+| distance_distance | numeric |  |
+| distance_layer | character |  |
+| distance_annuli | character |  |
+| distance_obs | integer |  |
+| transect_filter | list |  |
+
+### prepared_analysis_data_lod
+
+| Column | Type | Description |
+|---|---|---|
+| id | character | Unique specimen identifier |
+| transect | character | Laser ablation transect identifier (L/R/C) |
+| river | character | River name |
+| site | character | Site name |
+| site_num | integer | Numeric site identifier |
+| species | character | Mussel species |
+| baseline_volume | numeric |  |
+| baseline_width | numeric | Shell width (mm) |
+| baseline_length | numeric | Shell length (mm) |
+| baseline_height | numeric | Shell height (mm) |
+| baseline_weight | numeric | Weight measurement (g) |
+| n_annuli | numeric |  |
+| drawer | numeric |  |
+| dead | numeric |  |
+| prop_weight_lost | numeric | Weight measurement (g) |
+| moribund | numeric |  |
+| final_status | ordered/factor |  |
+| agrp_any_A | logical |  |
+| agrp_any_B | logical |  |
+| agrp_first_transect | logical |  |
+| agrp_first_transect_with_A | logical |  |
+| agrp_first_transect_with_B | logical |  |
+| agrp_first_transect_with_AB | logical |  |
+| agrp_transect_most_A | logical |  |
+| lod_element | character |  |
+| lod_lod | numeric |  |
+| transect_filter | list |  |
+
+
+
+### Added from Prepare Analysis Data
+
+## Data Dictionary (Analysis Data)
+
+### prepared_analysis_data
+
+**Note**: Contains nested list columns: `chemistry, distance, lod`. These are exported as separate CSVs (e.g., `prepared_analysis_data_COLUMNNAME.csv`).
+
+| Column | Type | Description |
+|---|---|---|
+| id | character | Unique specimen identifier |
+| transect | character | Laser ablation transect identifier (L/R/C) |
+| river | character | River name |
+| site | character | Site name |
+| site_num | integer | Numeric site identifier |
+| species | character | Mussel species |
+| baseline_volume | numeric |  |
+| baseline_width | numeric | Shell width (mm) |
+| baseline_length | numeric | Shell length (mm) |
+| baseline_height | numeric | Shell height (mm) |
+| baseline_weight | numeric | Weight measurement (g) |
+| n_annuli | numeric |  |
+| drawer | numeric |  |
+| dead | numeric |  |
+| prop_weight_lost | numeric | Weight measurement (g) |
+| moribund | numeric |  |
+| final_status | ordered/factor |  |
+| agrp_any_A | logical |  |
+| agrp_any_B | logical |  |
+| agrp_first_transect | logical |  |
+| agrp_first_transect_with_A | logical |  |
+| agrp_first_transect_with_B | logical |  |
+| agrp_first_transect_with_AB | logical |  |
+| agrp_transect_most_A | logical |  |
+| chemistry | list |  |
+| distance | list | Distance along the transect (microns) |
+| lod | list | Lower Limit of Detection |
+| transect_filter | list |  |
+
+### prepared_analysis_data_distance
+
+| Column | Type | Description |
+|---|---|---|
+| id | character | Unique specimen identifier |
+| transect | character | Laser ablation transect identifier (L/R/C) |
+| river | character | River name |
+| site | character | Site name |
+| site_num | integer | Numeric site identifier |
+| species | character | Mussel species |
+| baseline_volume | numeric |  |
+| baseline_width | numeric | Shell width (mm) |
+| baseline_length | numeric | Shell length (mm) |
+| baseline_height | numeric | Shell height (mm) |
+| baseline_weight | numeric | Weight measurement (g) |
+| n_annuli | numeric |  |
+| drawer | numeric |  |
+| dead | numeric |  |
+| prop_weight_lost | numeric | Weight measurement (g) |
+| moribund | numeric |  |
+| final_status | ordered/factor |  |
+| agrp_any_A | logical |  |
+| agrp_any_B | logical |  |
+| agrp_first_transect | logical |  |
+| agrp_first_transect_with_A | logical |  |
+| agrp_first_transect_with_B | logical |  |
+| agrp_first_transect_with_AB | logical |  |
+| agrp_transect_most_A | logical |  |
+| distance_distance | numeric |  |
+| distance_layer | character |  |
+| distance_annuli | character |  |
+| distance_obs | integer |  |
+| transect_filter | list |  |
+
+### prepared_analysis_data_lod
+
+| Column | Type | Description |
+|---|---|---|
+| id | character | Unique specimen identifier |
+| transect | character | Laser ablation transect identifier (L/R/C) |
+| river | character | River name |
+| site | character | Site name |
+| site_num | integer | Numeric site identifier |
+| species | character | Mussel species |
+| baseline_volume | numeric |  |
+| baseline_width | numeric | Shell width (mm) |
+| baseline_length | numeric | Shell length (mm) |
+| baseline_height | numeric | Shell height (mm) |
+| baseline_weight | numeric | Weight measurement (g) |
+| n_annuli | numeric |  |
+| drawer | numeric |  |
+| dead | numeric |  |
+| prop_weight_lost | numeric | Weight measurement (g) |
+| moribund | numeric |  |
+| final_status | ordered/factor |  |
+| agrp_any_A | logical |  |
+| agrp_any_B | logical |  |
+| agrp_first_transect | logical |  |
+| agrp_first_transect_with_A | logical |  |
+| agrp_first_transect_with_B | logical |  |
+| agrp_first_transect_with_AB | logical |  |
+| agrp_transect_most_A | logical |  |
+| lod_element | character |  |
+| lod_lod | numeric |  |
+| transect_filter | list |  |
+
+
+
+### Added from Prepare Analysis Data
+
+## Data Dictionary (Analysis Data)
+
+### prepared_analysis_data
+
+**Note**: Contains nested list columns: `chemistry, distance, lod`. These are exported as separate CSVs (e.g., `prepared_analysis_data_COLUMNNAME.csv`).
+
+| Column | Type | Description |
+|---|---|---|
+| id | character | Unique specimen identifier |
+| transect | character | Laser ablation transect identifier (L/R/C) |
+| river | character | River name |
+| site | character | Site name |
+| site_num | integer | Numeric site identifier |
+| species | character | Mussel species |
+| baseline_volume | numeric |  |
+| baseline_width | numeric | Shell width (mm) |
+| baseline_length | numeric | Shell length (mm) |
+| baseline_height | numeric | Shell height (mm) |
+| baseline_weight | numeric | Weight measurement (g) |
+| n_annuli | numeric |  |
+| drawer | numeric |  |
+| dead | numeric |  |
+| prop_weight_lost | numeric | Weight measurement (g) |
+| moribund | numeric |  |
+| final_status | ordered/factor |  |
+| agrp_any_A | logical |  |
+| agrp_any_B | logical |  |
+| agrp_first_transect | logical |  |
+| agrp_first_transect_with_A | logical |  |
+| agrp_first_transect_with_B | logical |  |
+| agrp_first_transect_with_AB | logical |  |
+| agrp_transect_most_A | logical |  |
+| chemistry | list |  |
+| distance | list | Distance along the transect (microns) |
+| lod | list | Lower Limit of Detection |
+| transect_filter | list |  |
+
+### prepared_analysis_data_distance
+
+| Column | Type | Description |
+|---|---|---|
+| id | character | Unique specimen identifier |
+| transect | character | Laser ablation transect identifier (L/R/C) |
+| river | character | River name |
+| site | character | Site name |
+| site_num | integer | Numeric site identifier |
+| species | character | Mussel species |
+| baseline_volume | numeric |  |
+| baseline_width | numeric | Shell width (mm) |
+| baseline_length | numeric | Shell length (mm) |
+| baseline_height | numeric | Shell height (mm) |
+| baseline_weight | numeric | Weight measurement (g) |
+| n_annuli | numeric |  |
+| drawer | numeric |  |
+| dead | numeric |  |
+| prop_weight_lost | numeric | Weight measurement (g) |
+| moribund | numeric |  |
+| final_status | ordered/factor |  |
+| agrp_any_A | logical |  |
+| agrp_any_B | logical |  |
+| agrp_first_transect | logical |  |
+| agrp_first_transect_with_A | logical |  |
+| agrp_first_transect_with_B | logical |  |
+| agrp_first_transect_with_AB | logical |  |
+| agrp_transect_most_A | logical |  |
+| distance_distance | numeric |  |
+| distance_layer | character |  |
+| distance_annuli | character |  |
+| distance_obs | integer |  |
+| transect_filter | list |  |
+
+### prepared_analysis_data_lod
+
+| Column | Type | Description |
+|---|---|---|
+| id | character | Unique specimen identifier |
+| transect | character | Laser ablation transect identifier (L/R/C) |
+| river | character | River name |
+| site | character | Site name |
+| site_num | integer | Numeric site identifier |
+| species | character | Mussel species |
+| baseline_volume | numeric |  |
+| baseline_width | numeric | Shell width (mm) |
+| baseline_length | numeric | Shell length (mm) |
+| baseline_height | numeric | Shell height (mm) |
+| baseline_weight | numeric | Weight measurement (g) |
+| n_annuli | numeric |  |
+| drawer | numeric |  |
+| dead | numeric |  |
+| prop_weight_lost | numeric | Weight measurement (g) |
+| moribund | numeric |  |
+| final_status | ordered/factor |  |
+| agrp_any_A | logical |  |
+| agrp_any_B | logical |  |
+| agrp_first_transect | logical |  |
+| agrp_first_transect_with_A | logical |  |
+| agrp_first_transect_with_B | logical |  |
+| agrp_first_transect_with_AB | logical |  |
+| agrp_transect_most_A | logical |  |
+| lod_element | character |  |
+| lod_lod | numeric |  |
+| transect_filter | list |  |
+
+
+
+### Added from Prepare Analysis Data
+
+## Data Dictionary (Analysis Data)
+
+### prepared_analysis_data
+
+**Note**: Contains nested list columns: `chemistry, distance, lod`. These are exported as separate CSVs (e.g., `prepared_analysis_data_COLUMNNAME.csv`).
+
+| Column | Type | Description |
+|---|---|---|
+| id | character | Unique specimen identifier |
+| transect | character | Laser ablation transect identifier (L/R/C) |
+| river | character | River name |
+| site | character | Site name |
+| site_num | integer | Numeric site identifier |
+| species | character | Mussel species |
+| baseline_volume | numeric |  |
+| baseline_width | numeric | Shell width (mm) |
+| baseline_length | numeric | Shell length (mm) |
+| baseline_height | numeric | Shell height (mm) |
+| baseline_weight | numeric | Weight measurement (g) |
+| n_annuli | numeric |  |
+| drawer | numeric |  |
+| dead | numeric |  |
+| prop_weight_lost | numeric | Weight measurement (g) |
+| moribund | numeric |  |
+| final_status | ordered/factor |  |
+| agrp_any_A | logical |  |
+| agrp_any_B | logical |  |
+| agrp_first_transect | logical |  |
+| agrp_first_transect_with_A | logical |  |
+| agrp_first_transect_with_B | logical |  |
+| agrp_first_transect_with_AB | logical |  |
+| agrp_transect_most_A | logical |  |
+| chemistry | list |  |
+| distance | list | Distance along the transect (microns) |
+| lod | list | Lower Limit of Detection |
+| transect_filter | list |  |
+
+### prepared_analysis_data_distance
+
+| Column | Type | Description |
+|---|---|---|
+| id | character | Unique specimen identifier |
+| transect | character | Laser ablation transect identifier (L/R/C) |
+| river | character | River name |
+| site | character | Site name |
+| site_num | integer | Numeric site identifier |
+| species | character | Mussel species |
+| baseline_volume | numeric |  |
+| baseline_width | numeric | Shell width (mm) |
+| baseline_length | numeric | Shell length (mm) |
+| baseline_height | numeric | Shell height (mm) |
+| baseline_weight | numeric | Weight measurement (g) |
+| n_annuli | numeric |  |
+| drawer | numeric |  |
+| dead | numeric |  |
+| prop_weight_lost | numeric | Weight measurement (g) |
+| moribund | numeric |  |
+| final_status | ordered/factor |  |
+| agrp_any_A | logical |  |
+| agrp_any_B | logical |  |
+| agrp_first_transect | logical |  |
+| agrp_first_transect_with_A | logical |  |
+| agrp_first_transect_with_B | logical |  |
+| agrp_first_transect_with_AB | logical |  |
+| agrp_transect_most_A | logical |  |
+| distance_distance | numeric |  |
+| distance_layer | character |  |
+| distance_annuli | character |  |
+| distance_obs | integer |  |
+| transect_filter | list |  |
+
+### prepared_analysis_data_lod
+
+| Column | Type | Description |
+|---|---|---|
+| id | character | Unique specimen identifier |
+| transect | character | Laser ablation transect identifier (L/R/C) |
+| river | character | River name |
+| site | character | Site name |
+| site_num | integer | Numeric site identifier |
+| species | character | Mussel species |
+| baseline_volume | numeric |  |
+| baseline_width | numeric | Shell width (mm) |
+| baseline_length | numeric | Shell length (mm) |
+| baseline_height | numeric | Shell height (mm) |
+| baseline_weight | numeric | Weight measurement (g) |
+| n_annuli | numeric |  |
+| drawer | numeric |  |
+| dead | numeric |  |
+| prop_weight_lost | numeric | Weight measurement (g) |
+| moribund | numeric |  |
+| final_status | ordered/factor |  |
+| agrp_any_A | logical |  |
+| agrp_any_B | logical |  |
+| agrp_first_transect | logical |  |
+| agrp_first_transect_with_A | logical |  |
+| agrp_first_transect_with_B | logical |  |
+| agrp_first_transect_with_AB | logical |  |
+| agrp_transect_most_A | logical |  |
+| lod_element | character |  |
+| lod_lod | numeric |  |
+| transect_filter | list |  |
+
+
+
+### Added from Prepare Analysis Data
+
+## Data Dictionary (Analysis Data)
+
+### prepared_analysis_data
+
+**Note**: Contains nested list columns: `chemistry, distance, lod`. These are exported as separate CSVs (e.g., `prepared_analysis_data_COLUMNNAME.csv`).
+
+| Column | Type | Description |
+|---|---|---|
+| id | character | Unique specimen identifier |
+| transect | character | Laser ablation transect identifier (L/R/C) |
+| river | character | River name |
+| site | character | Site name |
+| site_num | integer | Numeric site identifier |
+| species | character | Mussel species |
+| baseline_volume | numeric |  |
+| baseline_width | numeric | Shell width (mm) |
+| baseline_length | numeric | Shell length (mm) |
+| baseline_height | numeric | Shell height (mm) |
+| baseline_weight | numeric | Weight measurement (g) |
+| n_annuli | numeric |  |
+| drawer | numeric |  |
+| dead | numeric |  |
+| prop_weight_lost | numeric | Weight measurement (g) |
+| moribund | numeric |  |
+| final_status | ordered/factor |  |
+| agrp_any_A | logical |  |
+| agrp_any_B | logical |  |
+| agrp_first_transect | logical |  |
+| agrp_first_transect_with_A | logical |  |
+| agrp_first_transect_with_B | logical |  |
+| agrp_first_transect_with_AB | logical |  |
+| agrp_transect_most_A | logical |  |
+| chemistry | list |  |
+| distance | list | Distance along the transect (microns) |
+| lod | list | Lower Limit of Detection |
+| transect_filter | list |  |
+
+### prepared_analysis_data_distance
+
+| Column | Type | Description |
+|---|---|---|
+| id | character | Unique specimen identifier |
+| transect | character | Laser ablation transect identifier (L/R/C) |
+| river | character | River name |
+| site | character | Site name |
+| site_num | integer | Numeric site identifier |
+| species | character | Mussel species |
+| baseline_volume | numeric |  |
+| baseline_width | numeric | Shell width (mm) |
+| baseline_length | numeric | Shell length (mm) |
+| baseline_height | numeric | Shell height (mm) |
+| baseline_weight | numeric | Weight measurement (g) |
+| n_annuli | numeric |  |
+| drawer | numeric |  |
+| dead | numeric |  |
+| prop_weight_lost | numeric | Weight measurement (g) |
+| moribund | numeric |  |
+| final_status | ordered/factor |  |
+| agrp_any_A | logical |  |
+| agrp_any_B | logical |  |
+| agrp_first_transect | logical |  |
+| agrp_first_transect_with_A | logical |  |
+| agrp_first_transect_with_B | logical |  |
+| agrp_first_transect_with_AB | logical |  |
+| agrp_transect_most_A | logical |  |
+| distance_distance | numeric |  |
+| distance_layer | character |  |
+| distance_annuli | character |  |
+| distance_obs | integer |  |
+| transect_filter | list |  |
+
+### prepared_analysis_data_lod
+
+| Column | Type | Description |
+|---|---|---|
+| id | character | Unique specimen identifier |
+| transect | character | Laser ablation transect identifier (L/R/C) |
+| river | character | River name |
+| site | character | Site name |
+| site_num | integer | Numeric site identifier |
+| species | character | Mussel species |
+| baseline_volume | numeric |  |
+| baseline_width | numeric | Shell width (mm) |
+| baseline_length | numeric | Shell length (mm) |
+| baseline_height | numeric | Shell height (mm) |
+| baseline_weight | numeric | Weight measurement (g) |
+| n_annuli | numeric |  |
+| drawer | numeric |  |
+| dead | numeric |  |
+| prop_weight_lost | numeric | Weight measurement (g) |
+| moribund | numeric |  |
+| final_status | ordered/factor |  |
+| agrp_any_A | logical |  |
+| agrp_any_B | logical |  |
+| agrp_first_transect | logical |  |
+| agrp_first_transect_with_A | logical |  |
+| agrp_first_transect_with_B | logical |  |
+| agrp_first_transect_with_AB | logical |  |
+| agrp_transect_most_A | logical |  |
+| lod_element | character |  |
+| lod_lod | numeric |  |
+| transect_filter | list |  |
+

@@ -62,5 +62,13 @@
         ''}/bin/generate-csvs";
       };
 
+      apps.prepare-analysis = {
+        type = "app";
+        program = "${pkgs.writeShellScriptBin "prepare-analysis" ''
+          mkdir -p data
+          ${rEnv}/bin/Rscript -e 'devtools::load_all("."); rmarkdown::render("vignettes/prepare_analysis_data.Rmd")'
+        ''}/bin/prepare-analysis";
+      };
+
     });
 }

@@ -32,6 +32,159 @@ knitr::opts_chunk$set(
 ```{r}
 library(elktoeChemistry)
 library(dplyr)
+library(stringr)
+
+write_csvs <- function(data, file_path) {
+  base <- tools::file_path_sans_ext(file_path)
+  
+  list_cols <- names(data)[purrr::map_lgl(data, is.list)]
+  
+  # Exclude list columns that contain functions (e.g. transect_filter)
+  list_cols <- list_cols[purrr::map_lgl(list_cols, function(col_name) {
+    # Check first non-null element to see if it's a function
+    # Safely handle empty columns
+    col_vals <- data[[col_name]]
+    if (length(col_vals) == 0) return(FALSE)
+    
+    # Find first non-NA/NULL if possible, though functions probably aren't NA
+    first_val <- col_vals[[1]]
+    !is.function(first_val)
+  })]
+  
+  # Write the main file
+  readr::write_csv(
+    data %>% dplyr::select(-dplyr::one_of(list_cols)), 
+    glue::glue("{base}.csv")
+  )
+  
+  # Write list columns
+  for(lc in list_cols) {
+    nested <- data %>% 
+      dplyr::select(-dplyr::one_of(setdiff(list_cols, lc))) %>%
+      tidyr::unnest(cols = dplyr::all_of(lc), names_sep = "_")
+      
+    readr::write_csv(nested, glue::glue("{base}_{lc}.csv"))
+  }
+}
+
+write_data_dictionary <- function(data_list, output_dir) {
+  
+  infer_column_description <- function(col) {
+    
+    # Try to extract element symbol from pattern like Pb208_CPS or Mg_ppm_m24
+    element_match <- stringr::str_match(col, "^([A-Z][a-z]?)\\d*(_ppm|_CPS)")
+    element_name  <- ""
+    if (!is.na(element_match[1, 2])) {
+      sym <- element_match[1, 2]
+      # Lookup name if possible
+      try({
+        name <- PeriodicTable::name(sym)
+        if(!is.na(name) && name != "structure(list()") { 
+           element_name <- paste0(": ", name)
+        }
+      }, silent = TRUE)
+    }
+
+    case_when(
+      col == "id" ~ "Unique specimen identifier",
+      col == "transect" ~ "Laser ablation transect identifier (L/R/C)",
+      col == "distance" ~ "Distance along the transect (microns)",
+      col == "layer" ~ "Shell layer (ncr = nacre, psm = prismatic, ipx/opx = epoxy)",
+      col == "annuli" ~ "Annual growth ring identifier",
+      col == "species" ~ "Mussel species",
+      col == "river" ~ "River name",
+      col == "site" ~ "Site name",
+      col == "site_num" ~ "Numeric site identifier",
+      col == "Z" ~ "Treatment group assignment for randomization inference",
+      col == "obs" ~ "Observation index",
+      grepl("weight", col) ~ "Weight measurement (g)",
+      grepl("length", col) ~ "Shell length (mm)",
+      grepl("width", col) ~ "Shell width (mm)",
+      grepl("height", col) ~ "Shell height (mm)",
+      grepl("_CPS$", col) ~ paste0("Counts Per Second (raw ICP-MS signal)", element_name),
+      grepl("_ppm$", col) ~ paste0("Concentration in Parts Per Million", element_name),
+      col == "lod" ~ "Lower Limit of Detection",
+      col == "element" ~ "Chemical element symbol",
+      col == "mass" ~ "Atomic mass",
+      col == "symb" ~ "Element symbol",
+      col == "name" ~ "Element name", 
+      TRUE ~ ""
+    )
+  }
+
+  readme_path <- file.path(output_dir, "README.md")
+  
+  # Append if exists? The user likely wants a combined manifest.
+  # However, sink(append=TRUE) might mess up header structure if we aren't careful.
+  # Let's overwrite for now, or assume this script re-generates the whole README if run last.
+  # Actually, simpler to just APPEND if file exists.
+  
+  if(file.exists(readme_path)){
+    sink(readme_path, append = TRUE)
+    cat("\n\n") 
+  } else {
+    sink(readme_path)
+    cat("# ELKTOE CHEMISTRY DATA MANIFEST\n\n")
+    cat(sprintf("Generated on: %s\n\n", Sys.Date()))
+    cat("## Files\n\n")
+  }
+  
+  # Note: if we append, we can't easily list specific files under "## Files" at the top nicely.
+  # So maybe we just list files we are adding here.
+  
+  cat(sprintf("### Added from Prepare Analysis Data\n\n"))
+    
+  cat("## Data Dictionary (Analysis Data)\n\n")
+  
+  # Recursive function to document a dataframe
+  document_df <- function(df, title) {
+    cat(sprintf("### %s\n\n", title))
+    
+    # Identify list columns
+    list_cols <- names(df)[purrr::map_lgl(df, is.list)]
+    
+    # Exclude function list columns
+    list_cols <- list_cols[purrr::map_lgl(list_cols, function(col_name) {
+       col_vals <- df[[col_name]]
+       if (length(col_vals) == 0) return(FALSE)
+       !is.function(col_vals[[1]])
+    })]
+
+    if(length(list_cols) > 0) {
+      cat(sprintf("**Note**: Contains nested list columns: `%s`. These are exported as separate CSVs (e.g., `%s_COLUMNNAME.csv`).\n\n", 
+                  paste(list_cols, collapse = ", "), title))
+    }
+
+    # Document current columns
+    cat("| Column | Type | Description |\n")
+    cat("|---|---|---|\n")
+    
+    types <- purrr::map_chr(df, ~ paste(class(.x), collapse = "/"))
+    for(col in names(df)) {
+        desc <- infer_column_description(col)
+        cat(sprintf("| %s | %s | %s |\n", col, types[[col]], desc))
+    }
+    cat("\n")
+    
+    # Recursively document list columns
+    for(lc in list_cols) {
+       try({
+         sub_df <- df %>% 
+           dplyr::select(-dplyr::one_of(setdiff(list_cols, lc))) %>%
+           head(100) %>%
+           tidyr::unnest(cols = dplyr::all_of(lc), names_sep = "_")
+         
+         document_df(sub_df,  glue::glue("{title}_{lc}"))
+       }, silent = TRUE)
+    }
+  }
+  
+  for(name in names(data_list)) {
+    document_df(data_list[[name]], name)
+  }
+  sink()
+}
+
 valve_data   <- readRDS(params$inputs$valve_data)
 element_info <- readRDS(params$inputs$element_info)
 lod          <- readRDS(params$inputs$lod)
@@ -190,9 +343,31 @@ valve_data %>%
   ## Add the transect filter functions #### 
   dplyr::mutate(
     transect_filter = purrr::map(distance, ~ create_transect_filter(.x))
-  )  %>%
-  create_analysis_data_preparer() ->
-  analysis_data 
+  ) -> prepared_analysis_data
+  
+  analysis_data <- create_analysis_data_preparer(prepared_analysis_data)
+  
+  # Save Outputs
+  # Infer path for prepared data
+  prep_path <- sub("analysis_data.rds", "prepared_analysis_data.rds", params$outputs$analysis)
+  csv_path  <- sub("analysis_data.rds", "prepared_analysis_data.csv", params$outputs$analysis)
+  
+  saveRDS(prepared_analysis_data, file = prep_path)
+  write_csvs(prepared_analysis_data, file = csv_path)
+  
+  # Generate Dictionary
+  write_data_dictionary(list(
+    prepared_analysis_data = prepared_analysis_data
+  ), output_dir = dirname(params$outputs$analysis)) 
+  
+  # Reload to ensure clean state (avoids potential attribute issues)
+  clean_data <- readRDS(prep_path)
+  
+  # Sanitize: Strip names attributes from list columns to prevent vctrs errors
+  # This addresses the "names attribute [5100]" error without modifying package logic
+  clean_data[] <- lapply(clean_data, unname)
+  
+  analysis_data <- create_analysis_data_preparer(clean_data)
 
 saveRDS(analysis_data, file = params$outputs$analysis)
 ```
