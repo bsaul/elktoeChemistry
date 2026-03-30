@@ -34,37 +34,49 @@ library(elktoeChemistry)
 library(dplyr)
 library(stringr)
 
-write_csvs <- function(data, file_path) {
-  base <- tools::file_path_sans_ext(file_path)
-  
-  list_cols <- names(data)[purrr::map_lgl(data, is.list)]
-  
-  # Exclude list columns that contain functions (e.g. transect_filter)
-  list_cols <- list_cols[purrr::map_lgl(list_cols, function(col_name) {
-    # Check first non-null element to see if it's a function
-    # Safely handle empty columns
-    col_vals <- data[[col_name]]
-    if (length(col_vals) == 0) return(FALSE)
-    
-    # Find first non-NA/NULL if possible, though functions probably aren't NA
-    first_val <- col_vals[[1]]
-    !is.function(first_val)
-  })]
-  
-  # Write the main file
+write_flat_csvs <- function(data, base_path) {
+  base <- tools::file_path_sans_ext(base_path)
+
+  # Identify scalar (non-list) columns
+  scalar_cols <- names(data)[!purrr::map_lgl(data, is.list)]
+
+  # 1. Main file: scalar columns only
   readr::write_csv(
-    data %>% dplyr::select(-dplyr::one_of(list_cols)), 
+    data %>% dplyr::select(dplyr::all_of(scalar_cols)),
     glue::glue("{base}.csv")
   )
-  
-  # Write list columns
-  for(lc in list_cols) {
-    nested <- data %>% 
-      dplyr::select(-dplyr::one_of(setdiff(list_cols, lc))) %>%
-      tidyr::unnest(cols = dplyr::all_of(lc), names_sep = "_")
-      
-    readr::write_csv(nested, glue::glue("{base}_{lc}.csv"))
-  }
+
+  # 2. Distance: simple unnest
+  data %>%
+    dplyr::select(id, transect, distance) %>%
+    tidyr::unnest(cols = distance) %>%
+    readr::write_csv(glue::glue("{base}_distance.csv"))
+
+  # 3. LOD: simple unnest
+  data %>%
+    dplyr::select(id, transect, lod) %>%
+    tidyr::unnest(cols = lod) %>%
+    readr::write_csv(glue::glue("{base}_lod.csv"))
+
+  # 4. Chemistry: flatten deeply nested structure
+  #    (element -> signal_filter -> numeric_vector)
+  chem_flat <- purrr::pmap_dfr(
+    list(data$id, data$transect, data$chemistry, data$distance),
+    function(id, transect, chem, dist) {
+      chem_df <- tibble::tibble(
+        id = id,
+        transect = transect,
+        obs = dist$obs
+      )
+      for (element in names(chem)) {
+        for (signal in names(chem[[element]])) {
+          chem_df[[paste0(element, "__", signal)]] <- chem[[element]][[signal]]
+        }
+      }
+      chem_df
+    }
+  )
+  readr::write_csv(chem_flat, glue::glue("{base}_chemistry.csv"))
 }
 
 write_data_dictionary <- function(data_list, output_dir) {
@@ -350,10 +362,9 @@ valve_data %>%
   # Save Outputs
   # Infer path for prepared data
   prep_path <- sub("analysis_data.rds", "prepared_analysis_data.rds", params$outputs$analysis)
-  csv_path  <- sub("analysis_data.rds", "prepared_analysis_data.csv", params$outputs$analysis)
-  
+
   saveRDS(prepared_analysis_data, file = prep_path)
-  write_csvs(prepared_analysis_data, file = csv_path)
+  write_flat_csvs(prepared_analysis_data, base_path = prep_path)
   
   # Generate Dictionary
   write_data_dictionary(list(
